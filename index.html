@@ -12,12 +12,24 @@
     <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
+
+        <head>
+  <!-- Your other head tags -->
+  <link rel="stylesheet" href="./node_modules/lenis/dist/lenis.css">
+</head>
+<body>
+  <!-- Your website HTML -->
+
+  <script src="./node_modules/lenis/dist/lenis.min.js"></script>
+  <script src="./motion.js"></script>
+</body>
 /* ============ VARIABLES ============ */
 :root {
     --navy:#1B2838;--coral:#FF6B6B;--coral-h:#E55A5A;--sand:#E8D5C0;
     --charcoal:#2D2D2D;--off:#FAF8F5;--gray:#E0DDD8;--white:#FFFFFF;
     --muted:#7A8A9B;--nav-h:72px;
 }
+        
 
 /* ============ RESET ============ */
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
@@ -117,9 +129,9 @@ a{text-decoration:none;color:inherit}img{max-width:100%;display:block}ul,ol{list
 
 /* ============ STACKING CARDS ============ */
 .stack-section{padding:80px 0 20px}
-.stack-header{max-width:1200px;margin:0 auto 36px;padding:0 20px}
-.stack-header h2{font-size:clamp(26px,4vw,42px);margin-bottom:6px}
-.stack-header p{font-size:15px;color:var(--muted);max-width:480px}
+.stack-er{max-width:1200px;margin:0 auto 36px;padding:0 20px}
+.stack-er h2{font-size:clamp(26px,4vw,42px);margin-bottom:6px}
+.stack-er p{font-size:15px;color:var(--muted);max-width:480px}
 
 .stack-list{
     max-width:1060px;margin:0 auto;padding:0 20px;
@@ -371,7 +383,7 @@ a{text-decoration:none;color:inherit}img{max-width:100%;display:block}ul,ol{list
     .float-left { bottom: 78px; left: 12px; }
 }
 </style>
-</head>
+</>
 <body>
 
 <div id="progress"></div>
@@ -449,7 +461,7 @@ a{text-decoration:none;color:inherit}img{max-width:100%;display:block}ul,ol{list
                 <img src="coach-amir.png" alt="Mohd Amir" loading="lazy" onerror="this.style.display='none'">
                 <div class="coach-body">
                     <h3>Mohd Amir</h3>
-                    <p class="role">HEAD COACH &amp; FOUNDER</p>
+                    <p class="role"> COACH &amp; FOUNDER</p>
                     <p>Mastery in MMA, Kickboxing &amp; Fitness. Certified at the highest level with 15+ years of experience.</p>
                     <a href="tel:+917093772127" class="btn btn-wa btn-sm"><i class="fa-solid fa-phone"></i> +91 70937 72127</a>
                 </div>
