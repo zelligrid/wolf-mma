@@ -35,7 +35,7 @@
   gsap.registerPlugin(ScrollTrigger, SplitText);
 
   /* ---------- 2. SMOOTH SCROLL + NAV ---------- */
-  const lenis = new Lenis({ lerp: 0.1 });
+  const lenis = new Lenis({ lerp: 0.05 });
   lenis.on('scroll', ScrollTrigger.update);
   gsap.ticker.add(t => lenis.raf(t * 1000));
   gsap.ticker.lagSmoothing(0);
