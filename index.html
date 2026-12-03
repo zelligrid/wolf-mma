@@ -1,852 +1,957 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Vercel Speed Insights -->
+    <script>
+      window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
+    <!-- End Vercel Speed Insights -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WOLF MMA | Combat & Fitness Academy | Banjara Hills, Hyderabad</title>
+    <title>WOLF MMA | Combat & Fitness Academy | Banjara Hills</title>
     <meta name="description" content="Hardcore MMA, Kickboxing, BJJ, Boxing, and Strength Training in Banjara Hills, Hyderabad. No egos, just results. Book a free trial.">
-    <meta name="theme-color" content="#1B2838">
+    <meta name="theme-color" content="#05070D">
     <link rel="icon" type="image/jpeg" href="logo.jpeg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+
+    <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js-motion')</script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        /* ===== DARK NIGHT PALETTE – edit colours here ===== */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        night:    '#05070D',   // page background
+                        midnight: '#0A0F1C',   // alternate sections
+                        dusk:     '#111829',   // cards / boxes
+                        line:     '#1E2840',   // borders
+                        moon:     '#E8EEF8',   // headings, main buttons
+                        mist:     '#9AA8C2',   // body text
+                        ice:      '#9DB8FF',   // highlights, hovers, glow
+                    },
+                    fontFamily: {
+                        oswald: ['Oswald', 'sans-serif'],
+                        mono: ['Roboto Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <style>
+        /* ================= BASE ================= */
+        body { font-family: 'Roboto Mono', monospace; background-color: #05070D; color: #E8EEF8; overflow-x: hidden; }
+        h1, h2, h3, h4, .font-oswald { font-family: 'Oswald', sans-serif; text-transform: uppercase; }
+        ::selection { background: #9DB8FF; color: #05070D; }
 
-        <head>
-  <!-- Your other head tags -->
-  <link rel="stylesheet" href="./node_modules/lenis/dist/lenis.css">
+        .fight-btn { transition: background-color .15s, color .15s, border-color .15s, box-shadow .25s; }
+        .fight-btn:hover { box-shadow: 0 0 30px rgba(157,184,255,.35); }
+        .night-glow { box-shadow: 0 0 40px rgba(157,184,255,.16); }
+        .beast-glow { text-shadow: 0 0 40px rgba(157,184,255,.45); }
+
+        /* ================= NIGHT ATMOSPHERE ================= */
+        #home::after { content: ''; position: absolute; top: -25%; right: -15%; width: 70vw; height: 70vw;
+            max-width: 900px; max-height: 900px; border-radius: 50%; pointer-events: none; z-index: 1;
+            background: radial-gradient(circle, rgba(157,184,255,.14), transparent 62%); }
+
+        .night-sky {
+            background-image:
+                radial-gradient(1px 1px at 12% 18%, rgba(255,255,255,.5), transparent 60%),
+                radial-gradient(1px 1px at 68% 42%, rgba(255,255,255,.35), transparent 60%),
+                radial-gradient(1.5px 1.5px at 38% 76%, rgba(157,184,255,.5), transparent 60%),
+                radial-gradient(1px 1px at 86% 88%, rgba(255,255,255,.3), transparent 60%),
+                radial-gradient(1px 1px at 52% 8%, rgba(157,184,255,.4), transparent 60%);
+            background-size: 420px 420px;
+        }
+
+        body::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 70; opacity: .045;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+        /* ================= 3D GALLERY ================= */
+        .g3d-viewport { position: relative; height: 100vh; overflow: hidden; perspective: 1000px; perspective-origin: 50% 50%;
+            background: radial-gradient(ellipse at center, #0A0F1C 0%, #05070D 70%); }
+        .g3d-stage { position: absolute; inset: 0; transform-style: preserve-3d; }
+        .g3d-card { position: absolute; left: 50%; top: 50%; margin: 0; width: min(40vw, 560px); aspect-ratio: 4 / 3;
+            border-radius: 18px; overflow: hidden; border: 1px solid rgba(157,184,255,.18); background: #111829;
+            box-shadow: 0 30px 80px rgba(0,0,0,.65), 0 0 40px rgba(157,184,255,.08);
+            will-change: transform, opacity; backface-visibility: hidden; }
+        .g3d-card.tall { width: min(26vw, 380px); aspect-ratio: 3 / 4; }
+        .g3d-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .g3d-card figcaption { position: absolute; left: 14px; bottom: 12px; padding: 6px 10px; background: #E8EEF8; color: #05070D;
+            font: 700 12px/1 'Oswald', sans-serif; letter-spacing: .25em; }
+        .g3d-title { position: absolute; inset: 0; z-index: 2; display: grid; place-content: center; text-align: center; pointer-events: none; }
+        .g3d-counter { position: absolute; right: 2rem; bottom: 2rem; z-index: 3; color: #9AA8C2; letter-spacing: .2em; }
+        .g3d-counter span { color: #E8EEF8; font-size: 1.6rem; }
+        @media (max-width: 767px) {
+            .g3d-card { width: 72vw; border-radius: 12px; }
+            .g3d-card.tall { width: 52vw; }
+        }
+        /* Fallback grid when motion is off */
+        html:not(.js-motion) .g3d-viewport { height: auto; perspective: none; padding: 6rem 1rem; }
+        html:not(.js-motion) .g3d-title { position: static; }
+        html:not(.js-motion) .g3d-stage { position: static; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1rem; max-width: 1200px; margin: 3rem auto 0; }
+        html:not(.js-motion) .g3d-card, html:not(.js-motion) .g3d-card.tall { position: relative; left: auto; top: auto; width: 100%; aspect-ratio: 4 / 3; }
+        html:not(.js-motion) .g3d-counter { display: none; }
+
+        /* ================= MOTION ================= */
+        html.lenis, html.lenis body { height: auto; }
+        .lenis.lenis-smooth { scroll-behavior: auto !important; }
+        .lenis.lenis-stopped { overflow: hidden; }
+
+        .js-motion #home > .relative.z-10 { visibility: hidden; animation: wolfShow 0s 3s forwards; }
+        @keyframes wolfShow { to { visibility: visible; } }
+
+        #scroll-progress { position: fixed; top: 0; left: 0; width: 100%; height: 3px; transform-origin: 0 50%;
+            transform: scaleX(0); z-index: 80; pointer-events: none;
+            background: linear-gradient(90deg, #E8EEF8, #9DB8FF); box-shadow: 0 0 12px rgba(157,184,255,.6); }
+
+        .open-badge { display: inline-flex; align-items: center; gap: .6rem; padding: .45rem 1rem;
+            border: 1px solid currentColor; background: rgba(5,7,13,.75); backdrop-filter: blur(8px);
+            font: 700 13px/1 'Oswald', sans-serif; letter-spacing: .18em; }
+        .open-badge .pulse { width: 9px; height: 9px; border-radius: 50%; background: currentColor; animation: wolfPulse 1.4s infinite; }
+        @keyframes wolfPulse { 0% { box-shadow: 0 0 0 0 currentColor; } 100% { box-shadow: 0 0 0 10px transparent; } }
+        .hero-badge  { margin: -0.75rem 0 1.5rem; }
+        .sched-badge { margin: -1.75rem 0 2.5rem; }
+
+        .wolf-glow { animation: wolfGlow 2.8s ease-in-out infinite; }
+        @keyframes wolfGlow { 0%,100% { box-shadow: 0 0 0 rgba(0,0,0,0); } 50% { box-shadow: 0 0 34px rgba(157,184,255,.35); } }
+
+        .elite-border { border: 2px solid transparent;
+            background: linear-gradient(#111829, #111829) padding-box,
+                        linear-gradient(135deg, #E8EEF8, #9DB8FF, #1E2840) border-box; }
+
+        /* Custom cursor (mouse / trackpad only) */
+        @media (hover: hover) and (pointer: fine) {
+            html.has-cursor, html.has-cursor * { cursor: none !important; }
+            html.has-cursor input, html.has-cursor textarea { cursor: text !important; }
+        }
+        .c-dot, .c-ring { position: fixed; top: 0; left: 0; z-index: 9999; pointer-events: none; border-radius: 50%; will-change: transform; }
+        .c-dot  { width: 8px; height: 8px; background: #9DB8FF; box-shadow: 0 0 10px #9DB8FF; }
+        .c-ring { width: 40px; height: 40px; border: 1.5px solid #E8EEF8; mix-blend-mode: difference;
+            display: grid; place-items: center; transition: width .25s, height .25s, background-color .25s, border-color .25s; }
+        .c-ring span { font: 700 11px/1 'Oswald', sans-serif; letter-spacing: .15em; color: #05070D; opacity: 0; transition: opacity .2s; }
+        .c-ring.is-hover { width: 64px; height: 64px; background: #E8EEF8; }
+        .c-ring.is-cta   { width: 84px; height: 84px; background: #9DB8FF; border-color: #9DB8FF; mix-blend-mode: normal; }
+        .c-ring.is-cta span { opacity: 1; }
+        .claw { position: fixed; width: 60px; height: 60px; z-index: 9998; pointer-events: none; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .open-badge .pulse, .wolf-glow { animation: none !important; }
+        }
+    </style>
 </head>
-<body>
-  <!-- Your website HTML -->
+<body class="bg-night text-moon antialiased relative">
 
-  <script src="./node_modules/lenis/dist/lenis.min.js"></script>
-  <script src="./motion.js"></script>
-</body>
-/* ============ VARIABLES ============ */
-:root {
-    --navy:#1B2838;--coral:#FF6B6B;--coral-h:#E55A5A;--sand:#E8D5C0;
-    --charcoal:#2D2D2D;--off:#FAF8F5;--gray:#E0DDD8;--white:#FFFFFF;
-    --muted:#7A8A9B;--nav-h:72px;
-}
-        
-
-/* ============ RESET ============ */
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:"Agrave Pro",sans-serif;font-weight:400;line-height:1.6;background:var(--off);color:var(--navy);overflow-x:hidden}
-a{text-decoration:none;color:inherit}img{max-width:100%;display:block}ul,ol{list-style:none}
-::selection{background:var(--coral);color:#fff}
-
-/* ============ UTILITY ============ */
-.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
-.coral{color:var(--coral)}
-
-/* ============ BUTTONS ============ */
-.btn{display:inline-flex;align-items:center;gap:8px;border:none;border-radius:10px;
-    font-family:"Agrave Pro",sans-serif;font-weight:600;cursor:pointer;transition:.3s;font-size:15px}
-.btn-coral{background:var(--coral);color:#fff;padding:14px 36px}
-.btn-coral:hover{background:var(--coral-h);transform:translateY(-2px)}
-.btn-outline{background:transparent;border:2px solid var(--coral);color:var(--coral);padding:12px 34px}
-.btn-outline:hover{background:var(--coral);color:#fff}
-.btn-navy{background:var(--navy);color:#fff;padding:14px 36px}
-.btn-navy:hover{background:#263a52;transform:translateY(-2px)}
-.btn-wa{background:#25D366;color:#fff;padding:14px 30px}
-.btn-wa:hover{background:#1fb855;transform:translateY(-2px)}
-.btn-sm{padding:11px 24px;font-size:13px}
-
-/* ============ PROGRESS BAR ============ */
-#progress{position:fixed;top:0;left:0;height:3px;background:var(--coral);z-index:1200;transform-origin:0 50%;transform:scaleX(0)}
-
-/* ============ NAVBAR ============ */
-.nav{position:fixed;top:0;left:0;right:0;height:var(--nav-h);background:var(--navy);
-    display:flex;align-items:center;justify-content:space-between;padding:0 24px;z-index:1000;transition:transform .35s}
-.nav-logo{display:flex;align-items:center;gap:10px}
-.nav-logo img{width:40px;height:40px;object-fit:cover;border-radius:6px}
-.nav-logo span{font-size:20px;font-weight:700;color:var(--off);letter-spacing:.04em}
-.nav-links{display:flex;align-items:center;gap:22px}
-.nav-links a{color:var(--off);font-weight:500;font-size:14px;opacity:.85;transition:.3s}
-.nav-links a:hover{opacity:1;color:var(--coral)}
-.nav-links .cta{background:var(--coral);padding:10px 22px;border-radius:50px;opacity:1;font-weight:600}
-.nav-links .cta:hover{background:var(--coral-h)}
-#menu-btn{display:none;background:none;border:none;color:var(--off);font-size:22px;cursor:pointer}
-
-@media(max-width:768px){
-    .nav{padding:0 16px}
-    .nav-links{display:none;position:fixed;top:var(--nav-h);left:0;right:0;bottom:0;
-        background:var(--navy);flex-direction:column;padding:40px 24px;gap:24px;z-index:999}
-    .nav-links.open{display:flex}
-    .nav-links a{font-size:18px}
-    #menu-btn{display:block}
-}
-
-/* ============ HERO ============ */
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;
-    background:var(--navy);position:relative;overflow:hidden;padding:100px 20px 80px;text-align:center}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
-.hero::after{content:'';position:absolute;inset:0;
-    background:linear-gradient(to bottom,rgba(27,40,56,.4),rgba(27,40,56,.8))}
-.hero-inner{position:relative;z-index:2;max-width:700px}
-.hero-loc{display:inline-block;background:rgba(255,107,107,.12);color:var(--coral);
-    font-weight:600;font-size:13px;padding:8px 20px;border-radius:50px;margin-bottom:18px;letter-spacing:.06em}
-.hero h1{font-size:clamp(38px,7vw,76px);color:var(--off);margin-bottom:18px;font-weight:700}
-.hero p{font-size:clamp(15px,2.5vw,18px);color:var(--muted);max-width:500px;margin:0 auto 32px}
-.badge-live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.06em;margin-bottom:14px}
-.badge-live .dot{width:10px;height:10px;border-radius:50%;background:currentColor;animation:blink 1.4s infinite}
-@keyframes blink{0%{box-shadow:0 0 0 0 currentColor}100%{box-shadow:0 0 0 10px transparent}}
-
-/* ============ STATS ============ */
-.stats{background:var(--white);border-top:3px solid var(--coral);padding:44px 20px}
-.stats-grid{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
-.stat-n{font-size:clamp(36px,5vw,48px);font-weight:700;color:var(--navy)}
-.stat-l{font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.1em;margin-top:4px}
-@media(max-width:600px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
-
-/* ============ ABOUT ============ */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.about-text h2{font-size:clamp(26px,4vw,42px);margin-bottom:14px}
-.about-text>p{font-size:16px;color:#4a5568;margin-bottom:24px}
-.about-feats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
-.about-feat{background:var(--white);border:1px solid var(--gray);border-radius:10px;padding:16px;transition:.3s}
-.about-feat:hover{transform:translateY(-3px);box-shadow:0 6px 20px rgba(27,40,56,.08)}
-.about-feat i{font-size:20px;color:var(--coral);margin-bottom:6px}
-.about-feat h4{font-size:13px;font-weight:700;margin-bottom:2px}
-.about-feat p{font-size:12px;color:var(--muted);margin:0}
-.about-affil h4{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.08em;margin-bottom:8px}
-.about-affil li{font-size:13px;color:#4a5568;margin-bottom:4px}
-.about-affil li::before{content:'▸ ';color:var(--coral);font-weight:700}
-.coach-card{background:var(--white);border:1px solid var(--gray);border-radius:16px;overflow:hidden;transition:.3s}
-.coach-card:hover{transform:translateY(-4px);box-shadow:0 10px 36px rgba(27,40,56,.1)}
-.coach-card img{width:100%;height:280px;object-fit:cover}
-.coach-body{padding:22px}
-.coach-body h3{font-size:22px;margin-bottom:2px}
-.coach-body .role{color:var(--coral);font-weight:600;font-size:12px;letter-spacing:.06em;margin-bottom:8px}
-.coach-body>p{font-size:13px;color:var(--muted);margin-bottom:14px}
-@media(max-width:768px){
-    .about-grid{grid-template-columns:1fr;gap:32px}
-    .about-feats{grid-template-columns:1fr}
-}
-
-/* ============ STACKING CARDS ============ */
-.stack-section{padding:80px 0 20px}
-.stack-er{max-width:1200px;margin:0 auto 36px;padding:0 20px}
-.stack-er h2{font-size:clamp(26px,4vw,42px);margin-bottom:6px}
-.stack-er p{font-size:15px;color:var(--muted);max-width:480px}
-
-.stack-list{
-    max-width:1060px;margin:0 auto;padding:0 20px;
-    display:grid;gap:0;
-    padding-bottom:calc(var(--num,6) * 40px);
-}
-.stack-item{position:sticky;top:calc(var(--nav-h) + 12px + var(--i,0) * 28px)}
-
-.card-inner{
-    display:grid;grid-template-columns:1fr 1fr;
-    border-radius:20px;overflow:hidden;min-height:400px;
-    box-shadow:0 8px 40px rgba(27,40,56,.12);
-    transition:transform .4s,filter .4s;
-}
-.card-inner.buried{transform:scale(.95);filter:brightness(.9)}
-
-.card-text{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center}
-.card-text .tag{font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px;opacity:.6}
-.card-text h3{font-size:clamp(22px,3vw,34px);font-weight:700;margin-bottom:10px}
-.card-text p{font-size:14px;line-height:1.65;margin-bottom:20px}
-.card-actions{display:flex;flex-wrap:wrap;gap:10px}
-
-/* Card visual (emoji side) */
-.card-visual{display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;min-height:340px}
-.card-visual .icon-main{font-size:clamp(72px,12vw,130px);z-index:2;line-height:1;
-    filter:drop-shadow(0 8px 24px rgba(0,0,0,.12))}
-.card-visual .icon-bg{position:absolute;font-size:clamp(140px,24vw,260px);opacity:.08;z-index:1;transform:rotate(-15deg)}
-.card-visual .ring{position:absolute;border-radius:50%;border:2px solid rgba(255,255,255,.1);z-index:1}
-.ring-1{width:clamp(120px,18vw,200px);height:clamp(120px,18vw,200px)}
-.ring-2{width:clamp(180px,26vw,280px);height:clamp(180px,26vw,280px);border-color:rgba(255,255,255,.05)}
-
-/* Card themes */
-.t-white .card-text{background:var(--white);color:var(--navy)}
-.t-navy  .card-text{background:var(--navy);color:var(--off)}
-.t-navy  .card-text p{color:var(--muted)}
-.t-sand  .card-text{background:var(--sand);color:var(--navy)}
-.t-coral .card-text{background:var(--coral);color:#fff}
-.t-coral .card-text p{color:rgba(255,255,255,.85)}
-.t-dark  .card-text{background:var(--charcoal);color:var(--off)}
-.t-dark  .card-text p{color:var(--muted)}
-.t-off   .card-text{background:var(--off);color:var(--navy)}
-
-/* Visual gradients */
-.v-mma{background:linear-gradient(135deg,#1B2838,#2a4060)}
-.v-kick{background:linear-gradient(135deg,#FF6B6B,#ff8e8e)}
-.v-box{background:linear-gradient(135deg,#2D2D2D,#4a4a4a)}
-.v-bjj{background:linear-gradient(135deg,#1B2838,#34506e)}
-.v-karate{background:linear-gradient(135deg,#E8D5C0,#d4b896)}
-.v-karate .ring{border-color:rgba(27,40,56,.06) !important}
-.v-str{background:linear-gradient(135deg,#FF6B6B,#e55a5a)}
-.v-gym{background:linear-gradient(135deg,#E8D5C0,#c9b39c)}
-.v-gym .ring{border-color:rgba(27,40,56,.06) !important}
-.v-combat{background:linear-gradient(135deg,#FF6B6B,#d94f4f)}
-.v-online{background:linear-gradient(135deg,#1B2838,#2d4a6a)}
-.v-elite{background:linear-gradient(135deg,#1B2838,#0f1b28)}
-
-/* Plan pricing inside cards */
-.plan-prices{margin:14px 0}
-.plan-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;
-    border-bottom:1px solid rgba(0,0,0,.08);font-size:15px}
-.plan-row:last-child{border:none}
-.plan-row .dur{opacity:.65;font-size:14px}
-.plan-row .amt{font-weight:700;font-size:18px}
-.plan-row .couple{color:var(--coral);font-weight:600}
-.plan-sched{font-size:12px;opacity:.6;margin-top:10px}
-.plan-sched i{color:var(--coral);margin-right:4px}
-.plan-big-price{font-size:clamp(48px,7vw,72px);font-weight:700;margin:14px 0 6px;line-height:1}
-.plan-note{font-size:13px;opacity:.7}
-
-/* Dark card plan row borders */
-.t-navy .plan-row,.t-coral .plan-row,.t-dark .plan-row{border-color:rgba(255,255,255,.12)}
-
-/* ============ MOBILE STACKING CARDS ============ */
-@media(max-width:768px){
-    .stack-list{gap:20px;padding-bottom:0 !important;grid-template-rows:none !important}
-    .stack-item{position:relative !important;top:auto !important}
-    .card-inner{grid-template-columns:1fr;min-height:auto}
-    .card-inner.buried{transform:none !important;filter:none !important}
-    .card-visual{min-height:180px}
-    .card-text{padding:24px}
-    .plan-big-price{font-size:42px}
-    .policy-grid{grid-template-columns:1fr}
-}
-/* ============ MORE PROGRAMS ============ */
-.more-programs{max-width:1060px;margin:36px auto 0;padding:0 20px 60px}
-.more-programs h4{font-size:14px;font-weight:700;color:var(--muted);letter-spacing:.06em;margin-bottom:14px}
-.more-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
-.more-chip{background:var(--white);border:1px solid var(--gray);border-radius:10px;padding:14px;
-    display:flex;align-items:center;gap:10px;font-weight:600;font-size:13px;transition:.3s}
-.more-chip:hover{border-color:var(--coral);transform:translateY(-2px);box-shadow:0 4px 14px rgba(27,40,56,.08)}
-.more-chip i{color:var(--coral);font-size:18px}
-
-/* ============ TIMINGS ============ */
-.timings-bg{background:var(--sand);padding:80px 20px}
-.timings-inner{max-width:780px;margin:0 auto}
-.timings-inner h2{font-size:clamp(26px,4vw,42px);margin-bottom:8px}
-.time-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0 14px}
-.time-card{background:var(--white);border-radius:14px;padding:28px;text-align:center;border:1px solid rgba(0,0,0,.04);transition:.3s}
-.time-card:hover{transform:translateY(-3px)}
-.time-card i{font-size:26px;color:var(--coral);margin-bottom:8px}
-.time-card .days{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.06em;margin-bottom:4px}
-.time-card h3{font-size:15px;margin-bottom:8px}
-.time-card .time{font-size:clamp(20px,3vw,24px);font-weight:700;color:var(--coral)}
-.sun-bar{background:var(--navy);color:var(--off);border-radius:12px;padding:16px;text-align:center;font-size:15px;font-weight:700}
-.sun-bar i{color:var(--coral);margin-right:6px}
-@media(max-width:600px){.time-grid{grid-template-columns:1fr}}
-
-/* ============ TESTIMONIALS ============ */
-.testi-bg{background:var(--navy);padding:80px 20px}
-.testi-inner{max-width:1100px;margin:0 auto}
-.testi-inner h2{font-size:clamp(26px,4vw,42px);color:var(--off);margin-bottom:6px}
-.testi-inner>p{color:var(--muted);font-size:15px;margin-bottom:40px}
-.testi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
-.testi-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:24px;transition:.3s}
-.testi-card:hover{background:rgba(255,255,255,.1);transform:translateY(-3px)}
-.testi-stars{color:var(--coral);font-size:14px;margin-bottom:12px;letter-spacing:2px}
-.testi-card blockquote{font-size:14px;color:var(--off);line-height:1.7;margin-bottom:18px;font-style:italic}
-.testi-author{display:flex;align-items:center;gap:10px}
-.testi-avatar{width:38px;height:38px;border-radius:50%;background:var(--coral);display:flex;align-items:center;justify-content:center;
-    color:#fff;font-weight:700;font-size:15px;flex-shrink:0}
-.testi-name{font-size:13px;font-weight:700;color:var(--off)}
-.testi-role{font-size:11px;color:var(--muted)}
-
-/* ============ ADMISSION + POLICY ============ */
-.policy-grid{
-    display:grid;grid-template-columns:1fr 1fr;gap:16px;
-}
-.policy-grid::before{
-    content:'';
-    grid-column:1/-1;
-    height:1px;
-    background:var(--gray);
-    margin-bottom:8px;
-}
-.adm-box{background:var(--off);border:1px solid var(--gray);border-radius:12px;padding:22px;display:flex;justify-content:space-between;align-items:center}
-.adm-box h4{font-size:15px;font-weight:700}
-.adm-box .small{font-size:12px;color:var(--muted)}
-.adm-fee{font-size:clamp(28px,4vw,34px);font-weight:700;color:var(--coral)}
-.pol-box{background:rgba(255,107,107,.08);border-radius:12px;padding:22px}
-.pol-box h4{font-size:13px;font-weight:700;color:var(--coral);margin-bottom:6px}
-.pol-box p{font-size:12px;color:#4a5568;margin-bottom:3px}
-@media(max-width:600px){.policy-grid{grid-template-columns:1fr}}
-
-/* ============ CTA BANNER ============ */
-.cta-banner{background:var(--coral);padding:72px 20px;text-align:center}
-.cta-banner h2{font-size:clamp(26px,5vw,46px);color:#fff;margin-bottom:6px}
-.reveal-line{display:block;opacity:0;transform:translateY(24px);
-    transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
-.reveal-line.visible{opacity:1;transform:translateY(0)}
-
-/* ============ CONTACT ============ */
-.contact-bg{background:var(--off);padding:80px 20px}
-.contact-grid{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.contact-info h2{font-size:clamp(26px,4vw,38px);margin-bottom:28px}
-.ci{display:flex;gap:14px;margin-bottom:22px}
-.ci i{font-size:18px;color:var(--coral);margin-top:4px;width:20px;text-align:center;flex-shrink:0}
-.ci h4{font-size:14px;font-weight:700;margin-bottom:2px}
-.ci p{font-size:13px;color:var(--muted)}
-.ci a.link{color:var(--coral);font-weight:600;font-size:13px;border-bottom:1px solid}
-.ci a.link:hover{color:var(--coral-h)}
-.c-map{width:100%;height:180px;border-radius:12px;overflow:hidden;border:1px solid var(--gray);margin-top:6px}
-.c-map iframe{width:100%;height:100%;border:0}
-.form-card{background:var(--white);border:1px solid var(--gray);border-radius:16px;padding:28px}
-.form-card h3{font-size:20px;margin-bottom:3px}
-.form-card .sub{font-size:12px;color:var(--muted);margin-bottom:20px}
-.fg{margin-bottom:12px}
-.fg label{display:block;font-size:12px;font-weight:700;margin-bottom:4px;letter-spacing:.03em}
-.fg input,.fg select{width:100%;padding:12px;border:1px solid var(--gray);border-radius:8px;
-    font-family:"Agrave Pro",sans-serif;font-size:15px;color:var(--navy);background:var(--off);transition:.2s;
-    -webkit-appearance:none;appearance:none}
-.fg input:focus,.fg select:focus{outline:none;border-color:var(--coral)}
-.fg .err{color:var(--coral);font-size:12px;font-weight:600;margin-top:3px;display:none}
-.form-submit{width:100%;padding:16px;border:none;border-radius:10px;background:var(--coral);color:#fff;
-    font-family:"Agrave Pro",sans-serif;font-weight:700;font-size:16px;cursor:pointer;
-    display:flex;align-items:center;justify-content:center;gap:8px;transition:.3s;margin-top:4px;
-    min-height:52px}
-.form-submit:hover{background:var(--coral-h)}
-@media(max-width:768px){.contact-grid{grid-template-columns:1fr}}
-
-/* ============ FOOTER ============ */
-.footer{background:var(--charcoal);color:var(--off);padding:40px 20px;text-align:center}
-.footer-brand{font-size:22px;font-weight:700;margin-bottom:6px}
-.footer-copy{font-size:12px;color:var(--muted);margin-bottom:14px}
-.footer-socials{display:flex;justify-content:center;gap:14px}
-.footer-socials a{color:var(--muted);font-size:20px;transition:.2s;width:44px;height:44px;display:flex;align-items:center;justify-content:center}
-.footer-socials a:hover{color:var(--coral)}
-
-/* ============ FLOATING + STICKY ============ */
-.float-btns{position:fixed;bottom:88px;right:16px;z-index:50;display:flex;flex-direction:column;gap:8px}
-.float-btns a{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;transition:.2s}
-.float-btns a:hover{transform:scale(1.1)}
-.fwa{background:#25D366;color:#fff;box-shadow:0 4px 14px rgba(37,211,102,.3)}
-.fig{background:var(--navy);color:var(--off);border:1px solid rgba(255,255,255,.1)}
-.sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:900;background:var(--white);
-    border-top:1px solid var(--gray);padding:10px 16px;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
-.sticky-cta a{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;
-    border-radius:10px;background:var(--coral);color:#fff;font-weight:700;font-size:15px;min-height:48px}
-@media(max-width:768px){.sticky-cta{display:block}body{padding-bottom:64px}.float-btns{bottom:78px;right:12px}}
-
-/* ============ ANIMATIONS ============ */
-.choreo{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
-.choreo.in{opacity:1;transform:translateY(0)}
-[data-aos]{opacity:0;transition:opacity .6s ease,transform .6s ease}
-[data-aos="fade-up"]{transform:translateY(44px)}
-[data-aos="fade-left"]{transform:translateX(44px)}
-[data-aos="fade-right"]{transform:translateX(-44px)}
-[data-aos="zoom-in"]{transform:scale(.88)}
-[data-aos].vis{opacity:1;transform:none}
-    /* ============ LEFT FLOATING BUTTONS ============ */
-.float-left {
-    position: fixed;
-    bottom: 88px;
-    left: 16px;
-    z-index: 50;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-.float-left a {
-    width: 48px;
-    height: 48px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    transition: transform .2s, box-shadow .2s;
-}
-.float-left a:hover {
-    transform: scale(1.1);
-}
-.fl-gmail {
-    background: #EA4335;
-    color: #fff;
-    box-shadow: 0 4px 14px rgba(234, 67, 53, .3);
-}
-.fl-trial {
-    background: var(--coral);
-    color: #fff;
-    box-shadow: 0 4px 14px rgba(255, 107, 107, .3);
-    animation: pulse-trial 2s infinite;
-}
-@keyframes pulse-trial {
-    0%, 100% { box-shadow: 0 4px 14px rgba(255, 107, 107, .3); }
-    50% { box-shadow: 0 4px 24px rgba(255, 107, 107, .6); }
-}
-
-@media (max-width: 768px) {
-    .float-left { bottom: 78px; left: 12px; }
-}
-</style>
-</>
-<body>
-
-<div id="progress"></div>
-
-<div class="float-btns">
-    <a href="https://wa.me/917093772127" target="_blank" rel="noopener" aria-label="WhatsApp" class="fwa"><i class="fa-brands fa-whatsapp"></i></a>
-    <a href="https://www.instagram.com/wolf_mma_fitness/" target="_blank" rel="noopener" aria-label="Instagram" class="fig"><i class="fa-brands fa-instagram"></i></a>
-</div>
-
-<!-- Left floating buttons -->
-<div class="float-left">
-    <a href="mailto:wolfmmafitness1@gmail.com" aria-label="Email" class="fl-gmail" title="Email Us">
-        <i class="fa-solid fa-envelope"></i>
-    </a>
-    <a href="#contact" aria-label="Book Free Trial" class="fl-trial" title="Book Free Trial">
-        <i class="fa-solid fa-calendar-check"></i>
-    </a>
-</div>
-
-<div class="sticky-cta"><a href="#contact"><i class="fa-solid fa-bolt"></i> BOOK FREE TRIAL</a></div>
-
-<!-- ===== NAV ===== -->
-<nav class="nav">
-    <a href="/" class="nav-logo"><img src="logo.jpeg" alt="Wolf MMA"><span>WOLF <span class="coral">MMA</span></span></a>
-    <div class="nav-links" id="nav-links">
-        <a href="#about">About</a>
-        <a href="#programs">Programs</a>
-        <a href="#timings">Timings</a>
-        <a href="#testimonials">Reviews</a>
-        <a href="#plans">Plans</a>
-        <a href="#contact" class="cta">Free Trial</a>
+    <!-- Floating Social Buttons -->
+    <div class="fixed bottom-5 right-5 z-50 flex flex-col space-y-2">
+        <a href="https://wa.me/917093772127" target="_blank" rel="noopener" aria-label="WhatsApp"
+           class="w-12 h-12 bg-moon text-night flex items-center justify-center hover:bg-ice transition-colors night-glow">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="https://www.instagram.com/wolf_mma_fitness/" target="_blank" rel="noopener" aria-label="Instagram"
+           class="w-12 h-12 bg-dusk text-moon border border-line flex items-center justify-center hover:bg-ice hover:text-night transition-colors">
+            <i class="fa-brands fa-instagram text-2xl"></i>
+        </a>
     </div>
-    <button id="menu-btn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
-</nav>
 
-<!-- ===== HERO ===== -->
-<section class="hero" id="home">
-    <video autoplay muted loop playsinline><source src="boxing.mp4" type="video/mp4"></video>
-    <div class="hero-inner">
-        <div class="badge-live choreo" data-delay="0" id="hero-badge"></div>
-        <div class="choreo" data-delay="0"><span class="hero-loc">BANJARA HILLS · HYDERABAD</span></div>
-        <h1 class="choreo" data-delay="1">Unleash Your<br><span class="coral">Inner Beast</span></h1>
-        <p class="choreo" data-delay="2">MMA, Kickboxing, BJJ, Calisthenics, Karate &amp; more.<br>No egos. Just hard work and results.</p>
-        <div class="choreo" data-delay="3"><a href="#contact" class="btn btn-coral" style="font-size:17px;padding:16px 44px">Claim Free Trial</a></div>
-    </div>
-</section>
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-40 bg-night/75 backdrop-blur-md border-b border-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="/" class="flex items-center space-x-4 group">
+                    <div class="w-12 h-12 shrink-0 bg-dusk border border-line p-1">
+                        <img src="logo.jpeg" alt="Logo" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-2xl sm:text-3xl font-oswald font-bold tracking-widest text-moon leading-none">WOLF <span class="text-ice">MMA</span></span>
+                </a>
 
-<!-- ===== STATS ===== -->
-<section class="stats">
-    <div class="stats-grid">
-        <div data-aos="fade-up"><p class="stat-n"><span class="count" data-to="15">0</span><span class="coral">+</span></p><p class="stat-l">YEARS COACHING</p></div>
-        <div data-aos="fade-up"><p class="stat-n"><span class="count" data-to="11">0</span></p><p class="stat-l">PROGRAMS</p></div>
-        <div data-aos="fade-up"><p class="stat-n"><span class="count" data-to="5">0</span></p><p class="stat-l">EXPERT COACHES</p></div>
-        <div data-aos="fade-up"><p class="stat-n"><span class="count" data-to="6">0</span></p><p class="stat-l">DAYS A WEEK</p></div>
-    </div>
-</section>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-oswald tracking-widest text-mist">
+                    <a href="/" class="hover:text-ice transition-colors">HOME</a>
+                    <a href="#about" class="hover:text-ice transition-colors">ABOUT</a>
+                    <a href="#programs" class="hover:text-ice transition-colors">PROGRAMS</a>
+                    <a href="#plans" class="hover:text-ice transition-colors">PLANS</a>
+                    <a href="#schedule" class="hover:text-ice transition-colors">TIMINGS</a>
+                </div>
 
-<!-- ===== ABOUT ===== -->
-<section id="about" style="padding:80px 20px">
-    <div class="about-grid wrap">
-        <div class="about-text">
-            <h2 data-aos="fade-up">Forged in <span class="coral">Discipline</span></h2>
-            <p data-aos="fade-up">Established in 2016, Wolf MMA Fitness is a hardcore combat sports academy in Banjara Hills. Founded by Mohd Amir, we don't just teach fighting — we build character.</p>
-            <div class="about-feats" data-aos="fade-up">
-                <div class="about-feat"><i class="fa-solid fa-dumbbell"></i><h4>Pro Equipment</h4><p>Heavy bags, mats, weights built for combat.</p></div>
-                <div class="about-feat"><i class="fa-solid fa-award"></i><h4>Champion Coaches</h4><p>National &amp; international fighters.</p></div>
-            </div>
-            <div class="about-affil" data-aos="fade-up">
-                <h4>AFFILIATED WITH</h4>
-                <ul><li>Iskimos Kickboxing Academy</li><li>Intl Shaolins Ninja Kungfu</li><li>Shotokan Karate &amp; Kickers Martial Arts</li></ul>
-            </div>
-        </div>
-        <div data-aos="fade-left">
-            <div class="coach-card">
-                <img src="coach-amir.png" alt="Mohd Amir" loading="lazy" onerror="this.style.display='none'">
-                <div class="coach-body">
-                    <h3>Mohd Amir</h3>
-                    <p class="role"> COACH &amp; FOUNDER</p>
-                    <p>Mastery in MMA, Kickboxing &amp; Fitness. Certified at the highest level with 15+ years of experience.</p>
-                    <a href="tel:+917093772127" class="btn btn-wa btn-sm"><i class="fa-solid fa-phone"></i> +91 70937 72127</a>
+                <div class="hidden lg:block">
+                    <a href="#contact" class="inline-block bg-moon text-night border-2 border-moon font-oswald font-bold px-6 py-2 tracking-widest hover:bg-ice hover:border-ice fight-btn">
+                        FREE TRIAL
+                    </a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-moon focus:outline-none p-2" aria-label="Menu">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
                 </div>
             </div>
         </div>
-    </div>
-</section>
 
-<!-- ===== PROGRAMS — STACKING CARDS ===== -->
-<section id="programs" class="stack-section" style="background:var(--off)">
-    <div class="stack-header">
-        <h2 data-aos="fade-up">Training <span class="coral">Disciplines</span></h2>
-        <p data-aos="fade-up">Scroll through our combat &amp; fitness programs.</p>
-    </div>
-<ul class="stack-list" id="prog-stack" style="--num:6;grid-template-rows:repeat(6,68vh)">
-        <!-- MMA -->
-        <li class="stack-item" style="--i:0"><div class="card-inner t-coral">
-            <div class="card-text">
-                <p class="tag">01 — SIGNATURE</p>
-                <h3>Mixed Martial Arts</h3>
-                <p>Striking, wrestling and submission grappling combined. The ultimate combat discipline.</p>
-                <div class="card-actions">
-                    <a href="program-mma.html" class="btn btn-navy btn-sm">Details →</a>
-                    <a href="https://wa.me/917093772127?text=Hello!%20I%20am%20interested%20in%20MMA." target="_blank" class="btn btn-outline btn-sm" style="border-color:#fff;color:#fff">Enquire</a>
-                </div>
-            </div>
-            <div class="card-visual v-mma"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">🥊</span><span class="icon-main">🥊</span></div>
-        </div></li>
-
-        <!-- Kickboxing -->
-        <li class="stack-item" style="--i:1"><div class="card-inner t-navy">
-            <div class="card-text">
-                <p class="tag">02 — COMBAT</p>
-                <h3>Kickboxing / Muay Thai</h3>
-                <p>Punches, kicks, knees and elbows. Build explosive power and devastating combos.</p>
-                <div class="card-actions">
-                    <a href="program-kickboxing.html" class="btn btn-coral btn-sm">Details →</a>
-                    <a href="https://wa.me/917093772127?text=Hello!%20I%20am%20interested%20in%20Kickboxing." target="_blank" class="btn btn-outline btn-sm" style="border-color:var(--off);color:var(--off)">Enquire</a>
-                </div>
-            </div>
-            <div class="card-visual v-kick"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">🦵</span><span class="icon-main">🦶💥</span></div>
-        </div></li>
-
-        <!-- Boxing -->
-        <li class="stack-item" style="--i:2"><div class="card-inner t-white">
-            <div class="card-text">
-                <p class="tag">03 — SKILL</p>
-                <h3>Boxing</h3>
-                <p>Footwork, combinations, defense and bag work. The sweet science of timing and precision.</p>
-                <div class="card-actions">
-                    <a href="program-boxing.html" class="btn btn-coral btn-sm">Details →</a>
-                    <a href="https://wa.me/917093772127?text=Hello!%20I%20am%20interested%20in%20Boxing." target="_blank" class="btn btn-outline btn-sm">Enquire</a>
-                </div>
-            </div>
-            <div class="card-visual v-box"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">🥊</span><span class="icon-main">🥊🥊</span></div>
-        </div></li>
-
-        <!-- BJJ -->
-        <li class="stack-item" style="--i:3"><div class="card-inner t-sand">
-            <div class="card-text">
-                <p class="tag">04 — GRAPPLING</p>
-                <h3>BJJ / Wrestling</h3>
-                <p>Leverage, joint locks, takedowns and chokeholds. Master the ground game.</p>
-                <div class="card-actions">
-                    <a href="program-bjj.html" class="btn btn-navy btn-sm">Details →</a>
-                    <a href="https://wa.me/917093772127?text=Hello!%20I%20am%20interested%20in%20BJJ." target="_blank" class="btn btn-outline btn-sm">Enquire</a>
-                </div>
-            </div>
-            <div class="card-visual v-bjj"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">🤼</span><span class="icon-main">🤼‍♂️</span></div>
-        </div></li>
-
-        <!-- Karate -->
-        <li class="stack-item" style="--i:4"><div class="card-inner t-dark">
-            <div class="card-text">
-                <p class="tag">05 — TRADITIONAL</p>
-                <h3>Karate / Kung Fu</h3>
-                <p>Traditional forms, discipline and technique. Centuries-old arts that sharpen mind and body.</p>
-                <div class="card-actions">
-                    <a href="program-karate.html" class="btn btn-coral btn-sm">Details →</a>
-                    <a href="https://wa.me/917093772127?text=Hello!%20I%20am%20interested%20in%20Karate." target="_blank" class="btn btn-outline btn-sm" style="border-color:var(--off);color:var(--off)">Enquire</a>
-                </div>
-            </div>
-            <div class="card-visual v-karate"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">🥋</span><span class="icon-main">🥋</span></div>
-        </div></li>
-
-        <!-- Strength -->
-        <li class="stack-item" style="--i:5"><div class="card-inner t-off">
-            <div class="card-text">
-                <p class="tag">06 — FITNESS</p>
-                <h3>Strength &amp; Conditioning</h3>
-                <p>Functional strength, body shaping and athletic performance. Build a fighter's physique.</p>
-                <div class="card-actions">
-                    <a href="program-strength.html" class="btn btn-coral btn-sm">Details →</a>
-                    <a href="https://wa.me/917093772127?text=Hello!%20I%20am%20interested%20in%20Strength%20Training." target="_blank" class="btn btn-outline btn-sm">Enquire</a>
-                </div>
-            </div>
-            <div class="card-visual v-str"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">💪</span><span class="icon-main">🏋️</span></div>
-        </div></li>
-    </ul>
-
-    <div class="more-programs">
-        <h4>MORE PROGRAMS</h4>
-        <div class="more-grid">
-            <a href="program-calisthenics.html" class="more-chip"><i class="fa-solid fa-child-reaching"></i> Calisthenics</a>
-            <a href="program-parkour.html" class="more-chip"><i class="fa-solid fa-person-running"></i> Parkour</a>
-            <a href="program-personal-training.html" class="more-chip"><i class="fa-solid fa-user-check"></i> Personal Training</a>
-            <a href="program-kids.html" class="more-chip"><i class="fa-solid fa-children"></i> Kids Self-Defense</a>
-            <a href="program-online.html" class="more-chip"><i class="fa-solid fa-laptop"></i> Online Training</a>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-midnight border-b border-line px-4 pt-2 pb-6 space-y-4">
+            <a href="/" class="block py-2 font-oswald text-xl hover:text-ice">HOME</a>
+            <a href="#about" class="block py-2 font-oswald text-xl hover:text-ice">ABOUT</a>
+            <a href="#programs" class="block py-2 font-oswald text-xl hover:text-ice">PROGRAMS</a>
+            <a href="#plans" class="block py-2 font-oswald text-xl hover:text-ice">PLANS</a>
+            <a href="#schedule" class="block py-2 font-oswald text-xl hover:text-ice">TIMINGS</a>
+            <a href="#contact" class="block py-2 font-oswald text-xl hover:text-ice">CONTACT</a>
         </div>
-    </div>
-</section>
+    </nav>
 
-<!-- ===== TIMINGS ===== -->
-<section id="timings" class="timings-bg">
-    <div class="timings-inner">
-        <h2 data-aos="fade-up">Gym <span class="coral">Timings</span></h2>
-        <div class="badge-live" id="sched-badge" data-aos="fade-up" style="margin-top:6px"></div>
-        <div class="time-grid" data-aos="fade-up">
-            <div class="time-card"><i class="fa-solid fa-sun"></i><p class="days">MON – SAT</p><h3>Morning Slot</h3><p class="time">5:00 AM – 11:00 AM</p></div>
-            <div class="time-card"><i class="fa-solid fa-moon"></i><p class="days">MON – SAT</p><h3>Evening Slot</h3><p class="time">5:00 PM – 11:00 PM</p></div>
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 relative bg-night border-b border-line overflow-hidden">
+        <div class="absolute inset-0 z-0 overflow-hidden">
+            <video autoplay muted loop playsinline class="w-full h-full object-cover opacity-40">
+                <source src="boxing.mp4" type="video/mp4">
+            </video>
+            <div class="absolute inset-0 bg-gradient-to-t from-night via-transparent to-night/60"></div>
         </div>
-        <div class="sun-bar" data-aos="fade-up"><i class="fa-solid fa-lock"></i> SUNDAY: CLOSED</div>
-    </div>
-</section>
 
-<!-- ===== TESTIMONIALS ===== -->
-<section id="testimonials" class="testi-bg">
-    <div class="testi-inner">
-        <h2 data-aos="fade-up">What Our <span class="coral">Fighters</span> Say</h2>
-        <p data-aos="fade-up">Real reviews from real members.</p>
-        <div class="testi-grid">
-            <div class="testi-card" data-aos="fade-up">
-                <div class="testi-stars">★★★★★</div>
-                <blockquote>"Joined Wolf MMA 6 months ago for kickboxing. Lost 12 kgs and gained confidence I never knew I had. Amir bhai is the real deal."</blockquote>
-                <div class="testi-author"><div class="testi-avatar">R</div><div><p class="testi-name">Rahul S.</p><p class="testi-role">Kickboxing · 6 months</p></div></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full relative z-10 flex flex-col items-center justify-center text-center">
+            <div class="w-40 h-40 sm:w-56 sm:h-56 mb-8 bg-night border-2 border-moon/70 p-2 night-glow">
+                <img src="logo.jpeg" alt="Wolf MMA Logo" class="w-full h-full object-cover">
             </div>
-            <div class="testi-card" data-aos="fade-up">
-                <div class="testi-stars">★★★★★</div>
-                <blockquote>"Best MMA gym in Hyderabad. The environment pushes you harder every day. No fancy machines — just pure grit and proper coaching."</blockquote>
-                <div class="testi-author"><div class="testi-avatar">A</div><div><p class="testi-name">Arjun K.</p><p class="testi-role">MMA · 1 year</p></div></div>
+
+            <div class="inline-block bg-moon text-night font-oswald font-bold px-4 py-1 mb-6 tracking-widest text-sm">
+                BANJARA HILLS · HYDERABAD
             </div>
-            <div class="testi-card" data-aos="fade-up">
-                <div class="testi-stars">★★★★★</div>
-                <blockquote>"My son started Kids Self-Defense here. His discipline and focus improved dramatically — even his teachers noticed the change."</blockquote>
-                <div class="testi-author"><div class="testi-avatar">P</div><div><p class="testi-name">Priya M.</p><p class="testi-role">Kids Program · Parent</p></div></div>
+            <h1 class="text-5xl sm:text-7xl lg:text-8xl font-bold leading-none tracking-tighter mb-6 text-moon">
+                UNLEASH YOUR<br>
+                <span class="text-ice beast-glow">INNER BEAST</span>
+            </h1>
+            <p class="text-base sm:text-xl font-mono text-mist max-w-2xl mx-auto mb-10">
+                MMA, Kickboxing, BJJ, Calisthenics, Karate & more. No egos. Just hard work and results.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-moon text-night border-2 border-moon font-oswald font-bold text-xl px-8 py-4 tracking-widest text-center hover:bg-ice hover:border-ice fight-btn">
+                    CLAIM FREE TRIAL
+                </a>
+                <a href="#programs" class="bg-night/40 text-moon border-2 border-moon/60 font-oswald font-bold text-xl px-8 py-4 tracking-widest text-center hover:bg-moon hover:text-night fight-btn">
+                    VIEW PROGRAMS
+                </a>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- ===== PLANS — STACKING CARDS ===== -->
-<section id="plans" class="stack-section" style="background:var(--white)">
-    <div class="stack-header">
-        <h2 data-aos="fade-up">Memberships &amp; <span class="coral">Plans</span></h2>
-        <p data-aos="fade-up">Transparent pricing. No hidden charges.</p>
-    </div>
-<ul class="stack-list" id="plan-stack" style="--num:4;grid-template-rows:repeat(4,72vh)">
-        <!-- Gym Membership -->
-        <li class="stack-item" style="--i:0"><div class="card-inner t-white">
-            <div class="card-text">
-                <p class="tag">GYM MEMBERSHIP</p>
-                <h3>Offline Training</h3>
-                <p>Full access to gym floor, equipment &amp; open training hours.</p>
-                <div class="plan-prices">
-                    <div class="plan-row"><span class="dur">1 Month</span><span class="amt">₹2,999 <span class="couple">/ ₹4,999</span></span></div>
-                    <div class="plan-row"><span class="dur">3 Months</span><span class="amt">₹6,999 <span class="couple">/ ₹11,999</span></span></div>
-                    <div class="plan-row"><span class="dur">6 Months <span style="color:var(--coral)">★</span></span><span class="amt">₹9,999 <span class="couple">/ ₹17,999</span></span></div>
-                    <div class="plan-row"><span class="dur">1 Year</span><span class="amt">₹14,999 <span class="couple">/ ₹25,999</span></span></div>
+    <!-- Stats Strip -->
+    <section id="stats" class="bg-dusk border-b border-line">
+        <div class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+            <div class="stat"><p class="font-oswald text-5xl sm:text-6xl font-bold text-moon"><span class="count" data-to="15">15</span><span class="text-ice">+</span></p><p class="font-mono text-xs font-bold tracking-widest mt-2 text-mist">YEARS OF COACHING</p></div>
+            <div class="stat"><p class="font-oswald text-5xl sm:text-6xl font-bold text-moon"><span class="count" data-to="11">11</span></p><p class="font-mono text-xs font-bold tracking-widest mt-2 text-mist">PROGRAMS</p></div>
+            <div class="stat"><p class="font-oswald text-5xl sm:text-6xl font-bold text-moon"><span class="count" data-to="5">5</span></p><p class="font-mono text-xs font-bold tracking-widest mt-2 text-mist">EXPERT COACHES</p></div>
+            <div class="stat"><p class="font-oswald text-5xl sm:text-6xl font-bold text-moon"><span class="count" data-to="6">6</span></p><p class="font-mono text-xs font-bold tracking-widest mt-2 text-mist">DAYS A WEEK</p></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-midnight night-sky relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl sm:text-6xl font-bold tracking-tighter mb-6 text-moon">
+                        FORGED IN<br><span class="text-ice">DISCIPLINE</span>
+                    </h2>
+                    <p class="text-lg font-mono mb-6 font-bold text-mist">
+                        Established in 2016, Wolf MMA Fitness is a hardcore combat sports academy in Banjara Hills. Founded by Mohd Amir, we don't just teach fighting—we build character.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="border border-line bg-dusk p-4 hover:border-ice transition-colors">
+                            <h4 class="font-bold text-xl mb-2 text-moon"><i class="fa-solid fa-dumbbell text-ice"></i> PRO EQUIPMENT</h4>
+                            <p class="text-sm font-mono text-mist">Heavy bags, mats, and weights built for combat.</p>
+                        </div>
+                        <div class="border border-line bg-dusk p-4 hover:border-ice transition-colors">
+                            <h4 class="font-bold text-xl mb-2 text-moon"><i class="fa-solid fa-award text-ice"></i> CHAMPION COACHES</h4>
+                            <p class="text-sm font-mono text-mist">Train with national and international fighters.</p>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="font-oswald font-bold text-xl mb-4 border-b border-line pb-2 text-moon">AFFILIATED WITH:</h4>
+                        <ul class="font-mono text-sm space-y-2 font-bold text-mist">
+                            <li><i class="fa-solid fa-caret-right text-ice"></i> Iskimos Kickboxing Academy</li>
+                            <li><i class="fa-solid fa-caret-right text-ice"></i> Intl Shaolins Ninja Kungfu</li>
+                            <li><i class="fa-solid fa-caret-right text-ice"></i> Shotokan Karate & Kickers Martial Arts</li>
+                        </ul>
+                    </div>
                 </div>
-                <p style="font-size:11px;color:var(--muted)">Black = Single · <span class="coral">Coral</span> = Couple</p>
-                <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20the%20Gym%20Membership." target="_blank" class="btn btn-coral btn-sm" style="margin-top:12px">Enquire Now</a>
-            </div>
-            <div class="card-visual v-gym"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">🏋️</span><span class="icon-main">🏋️‍♂️</span></div>
-        </div></li>
 
-        <!-- Combat Sports -->
-        <li class="stack-item" style="--i:1"><div class="card-inner t-navy">
-            <div class="card-text">
-                <p class="tag">COMBAT SPORTS</p>
-                <h3>Boxing · Kickboxing · MMA</h3>
-                <p>Dedicated combat classes. Mon / Wed / Fri.</p>
-                <div class="plan-prices">
-                    <div class="plan-row"><span class="dur">1 Month</span><span class="amt" style="color:var(--off)">₹4,999</span></div>
-                    <div class="plan-row"><span class="dur">3 Months</span><span class="amt" style="color:var(--off)">₹12,999</span></div>
-                    <div class="plan-row"><span class="dur">6 Months</span><span class="amt" style="color:var(--off)">₹19,999</span></div>
+                <!-- Head Coach -->
+                <div class="amir-card border border-line bg-dusk night-glow flex flex-col">
+                    <div class="relative w-full h-80 border-b border-line overflow-hidden bg-night">
+                        <img src="coach-amir.png" alt="Mohd Amir" loading="lazy" decoding="async" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-3xl font-bold uppercase mb-1 text-moon">MOHD AMIR</h3>
+                        <p class="text-ice font-mono font-bold mb-4 tracking-widest">HEAD COACH & FOUNDER</p>
+                        <p class="font-mono text-sm mb-6 leading-relaxed text-mist">Mastery in MMA, Kickboxing & Fitness Skills. Certified at the highest level with 15+ years of teaching experience.</p>
+                        <a href="tel:+917093772127" class="inline-block bg-moon text-night font-oswald font-bold text-lg px-6 py-3 tracking-wider hover:bg-ice transition-colors"><i class="fa-solid fa-phone mr-2"></i> +91 70937 72127</a>
+                    </div>
                 </div>
-                <div class="plan-sched"><i class="fa-regular fa-clock"></i> Boxing AM 8–9 | PM 7–8 · Kickboxing AM 7–8 | PM 8–9</div>
-                <a href="https://wa.me/917093772127?text=Hi,%20I%20am%20interested%20in%20Combat%20Sports." target="_blank" class="btn btn-coral btn-sm" style="margin-top:14px">Enquire Now</a>
             </div>
-            <div class="card-visual v-combat"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">⚔️</span><span class="icon-main">⚔️</span></div>
-        </div></li>
+        </div>
+    </section>
 
-        <!-- Online -->
-        <li class="stack-item" style="--i:2"><div class="card-inner t-sand">
-            <div class="card-text">
-                <p class="tag">ONLINE</p>
-                <h3>Train From Home</h3>
-                <p>Live virtual classes &amp; personalized coaching from anywhere.</p>
-                <div class="plan-prices">
-                    <div class="plan-row"><span class="dur">1 Month</span><span class="amt">₹2,500</span></div>
-                    <div class="plan-row"><span class="dur">3 Months</span><span class="amt">₹7,000</span></div>
-                    <div class="plan-row"><span class="dur">6 Months</span><span class="amt">₹14,000</span></div>
-                    <div class="plan-row"><span class="dur">1 Year</span><span class="amt">₹24,000</span></div>
+    <!-- Inside the Gym – 3D fly-through gallery -->
+    <section id="gallery" class="relative bg-night border-y border-line">
+        <div class="g3d-viewport">
+            <div class="g3d-title">
+                <p class="font-mono text-xs tracking-[0.4em] text-ice mb-4">SCROLL TO STEP INSIDE</p>
+                <h2 class="text-5xl sm:text-7xl lg:text-8xl font-bold tracking-tighter text-moon">INSIDE THE <span class="text-ice">GYM</span></h2>
+            </div>
+            <div class="g3d-stage">
+                <figure class="g3d-card"><img src="gym-1.png" alt="Inside Wolf MMA 1" decoding="async"><figcaption>WOLF · 01</figcaption></figure>
+                <figure class="g3d-card tall"><img src="gym-2.png" alt="Inside Wolf MMA 2" decoding="async"><figcaption>WOLF · 02</figcaption></figure>
+                <figure class="g3d-card"><img src="gym-3.png" alt="Inside Wolf MMA 3" decoding="async"><figcaption>WOLF · 03</figcaption></figure>
+            </div>
+            <div class="g3d-counter font-oswald"><span id="g3d-num">01</span> / 03</div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-20 bg-night night-sky border-b border-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl sm:text-6xl font-bold tracking-tighter mb-12 border-l-4 border-ice pl-4 text-moon">TRAINING <span class="text-ice">DISCIPLINES</span></h2>
+            <div id="programs-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 border-t border-l border-line"></div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="plans" class="py-20 bg-midnight night-sky">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl sm:text-6xl font-bold tracking-tighter mb-12 border-l-4 border-ice pl-4 text-moon">MEMBERSHIPS & <span class="text-ice">PLANS</span></h2>
+
+            <!-- Gym Memberships -->
+            <div class="mb-16">
+                <div class="flex flex-col md:flex-row items-center justify-between mb-6">
+                    <h3 class="text-2xl font-bold tracking-widest text-ice">OFFLINE GYM MEMBERSHIPS</h3>
+                    <div class="flex border border-moon/60 mt-4 md:mt-0">
+                        <button id="toggle-single" class="px-6 py-2 font-oswald font-bold bg-moon text-night transition-colors">SINGLE</button>
+                        <button id="toggle-couple" class="px-6 py-2 font-oswald font-bold text-moon hover:bg-dusk transition-colors">COUPLE</button>
+                    </div>
                 </div>
-                <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20Online%20Training." target="_blank" class="btn btn-navy btn-sm" style="margin-top:12px">Join Now</a>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="border border-line p-6 flex flex-col justify-between hover:border-ice transition-colors bg-dusk">
+                        <div>
+                            <p class="font-mono text-mist/60 mb-2">01.</p>
+                            <h4 class="text-2xl font-bold mb-4 text-moon">ONE MONTH</h4>
+                            <p class="text-4xl font-oswald font-bold text-moon mb-2 price-display" data-single="₹2,999" data-couple="₹4,999">₹2,999</p>
+                            <p class="text-xs font-mono text-mist uppercase type-display">SINGLE</p>
+                        </div>
+                        <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20the%201%20Month%20Gym%20Membership." target="_blank" class="mt-6 block text-center border border-moon/60 text-moon font-oswald font-bold py-2 hover:bg-moon hover:text-night transition-colors">ENQUIRE NOW</a>
+                    </div>
+                    <div class="border border-line p-6 flex flex-col justify-between hover:border-ice transition-colors bg-dusk">
+                        <div>
+                            <p class="font-mono text-mist/60 mb-2">02.</p>
+                            <h4 class="text-2xl font-bold mb-4 text-moon">THREE MONTHS</h4>
+                            <p class="text-4xl font-oswald font-bold text-moon mb-2 price-display" data-single="₹6,999" data-couple="₹11,999">₹6,999</p>
+                            <p class="text-xs font-mono text-mist uppercase type-display">SINGLE</p>
+                        </div>
+                        <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20the%203%20Month%20Gym%20Membership." target="_blank" class="mt-6 block text-center border border-moon/60 text-moon font-oswald font-bold py-2 hover:bg-moon hover:text-night transition-colors">ENQUIRE NOW</a>
+                    </div>
+                    <div class="border border-ice p-6 flex flex-col justify-between bg-dusk relative wolf-glow">
+                        <div class="absolute top-0 right-0 bg-ice text-night font-mono text-xs font-bold px-2 py-1">★ POPULAR</div>
+                        <div>
+                            <p class="font-mono text-mist/60 mb-2">03.</p>
+                            <h4 class="text-2xl font-bold mb-4 text-ice">SIX MONTHS</h4>
+                            <p class="text-4xl font-oswald font-bold text-moon mb-2 price-display" data-single="₹9,999" data-couple="₹17,999">₹9,999</p>
+                            <p class="text-xs font-mono text-mist uppercase type-display">SINGLE</p>
+                        </div>
+                        <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20the%206%20Month%20Gym%20Membership." target="_blank" class="mt-6 block text-center bg-moon text-night font-oswald font-bold py-2 hover:bg-ice transition-colors">ENQUIRE NOW</a>
+                    </div>
+                    <div class="border border-line p-6 flex flex-col justify-between hover:border-ice transition-colors bg-dusk">
+                        <div>
+                            <p class="font-mono text-mist/60 mb-2">04.</p>
+                            <h4 class="text-2xl font-bold mb-4 text-moon">ONE YEAR</h4>
+                            <p class="text-4xl font-oswald font-bold text-moon mb-2 price-display" data-single="₹14,999" data-couple="₹25,999">₹14,999</p>
+                            <p class="text-xs font-mono text-mist uppercase type-display">SINGLE</p>
+                        </div>
+                        <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20the%201%20Year%20Gym%20Membership." target="_blank" class="mt-6 block text-center border border-moon/60 text-moon font-oswald font-bold py-2 hover:bg-moon hover:text-night transition-colors">ENQUIRE NOW</a>
+                    </div>
+                </div>
             </div>
-            <div class="card-visual v-online"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">💻</span><span class="icon-main">📱💪</span></div>
-        </div></li>
 
-        <!-- Elite -->
-        <li class="stack-item" style="--i:3"><div class="card-inner t-coral">
-            <div class="card-text">
-                <p class="tag">BEST VALUE</p>
-                <h3>Elite Annual Package</h3>
-                <p>Full access to ALL combat programs for 12 months.</p>
-                <p class="plan-big-price" style="color:#fff">₹34,999</p>
-                <p class="plan-note">MMA + Kickboxing + Boxing + BJJ + Karate — all included.</p>
-                <a href="https://wa.me/917093772127?text=Hi,%20I%20am%20interested%20in%20the%20Elite%20Annual%20Package." target="_blank" class="btn btn-navy" style="margin-top:16px">Get Elite Access</a>
+            <!-- Online Training -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold tracking-widest text-ice mb-6">ONLINE TRAINING PACKAGES</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="border border-line p-6 bg-dusk text-center hover:border-ice transition-colors">
+                        <h4 class="text-xl font-bold mb-2 text-moon">MONTHLY</h4>
+                        <p class="text-3xl font-oswald font-bold text-moon mb-4">₹2,500</p>
+                        <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20Online%20Training%20(1%20Month)." target="_blank" class="block border border-moon/60 text-moon font-oswald py-2 hover:bg-moon hover:text-night transition-colors">JOIN</a>
+                    </div>
+                    <div class="border border-line p-6 bg-dusk text-center hover:border-ice transition-colors">
+                        <h4 class="text-xl font-bold mb-2 text-moon">QUARTERLY</h4>
+                        <p class="text-3xl font-oswald font-bold text-moon mb-4">₹7,000</p>
+                        <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20Online%20Training%20(3%20Months)." target="_blank" class="block border border-moon/60 text-moon font-oswald py-2 hover:bg-moon hover:text-night transition-colors">JOIN</a>
+                    </div>
+                    <div class="border border-line p-6 bg-dusk text-center hover:border-ice transition-colors">
+                        <h4 class="text-xl font-bold mb-2 text-moon">HALF-YEARLY</h4>
+                        <p class="text-3xl font-oswald font-bold text-moon mb-4">₹14,000</p>
+                        <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20Online%20Training%20(6%20Months)." target="_blank" class="block border border-moon/60 text-moon font-oswald py-2 hover:bg-moon hover:text-night transition-colors">JOIN</a>
+                    </div>
+                    <div class="border border-line p-6 bg-dusk text-center hover:border-ice transition-colors">
+                        <h4 class="text-xl font-bold mb-2 text-moon">YEARLY</h4>
+                        <p class="text-3xl font-oswald font-bold text-moon mb-4">₹24,000</p>
+                        <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20Online%20Training%20(12%20Months)." target="_blank" class="block border border-moon/60 text-moon font-oswald py-2 hover:bg-moon hover:text-night transition-colors">JOIN</a>
+                    </div>
+                </div>
             </div>
-            <div class="card-visual v-elite"><div class="ring ring-1"></div><div class="ring ring-2"></div><span class="icon-bg">🏆</span><span class="icon-main">🏆</span></div>
-        </div></li>
-    </ul>
 
-    <!-- Admission + Policy — clearly separated -->
-<div style="max-width:1060px;margin:0 auto;padding:80px 20px 60px">
-    <h3 data-aos="fade-up" style="font-size:20px;font-weight:700;margin-bottom:20px;color:var(--navy)">
-        Additional <span class="coral">Info</span>
-    </h3>
-    <div class="policy-grid" data-aos="fade-up">
-        <div class="adm-box">
-            <div>
-                <h4>One-Time Admission Fee</h4>
-                <p class="small">Required for new enrollments.</p>
+            <!-- Combat Sports -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold tracking-widest text-ice mb-6">COMBAT SPORTS PRICING</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="border border-line p-6 bg-dusk hover:border-ice transition-colors">
+                        <h4 class="text-2xl font-bold text-moon mb-1">BOXING</h4>
+                        <p class="text-xs font-mono text-mist uppercase mb-4">Skill & Conditioning</p>
+                        <div class="space-y-2 font-mono text-sm text-mist border-t border-b border-line py-4 mb-4">
+                            <div class="flex justify-between"><span>1 Month</span> <span class="font-bold text-moon">₹4,999</span></div>
+                            <div class="flex justify-between"><span>3 Months</span> <span class="font-bold text-moon">₹12,999</span></div>
+                            <div class="flex justify-between"><span>6 Months</span> <span class="font-bold text-moon">₹19,999</span></div>
+                        </div>
+                        <p class="text-xs font-mono text-mist"><i class="fa-regular fa-calendar mr-1 text-ice"></i> Schedule: Mon / Wed / Fri</p>
+                        <p class="text-xs font-mono text-mist"><i class="fa-regular fa-clock mr-1 text-ice"></i> AM: 8:00 - 9:00 | PM: 7:00 - 8:00</p>
+                    </div>
+                    <div class="border border-line p-6 bg-dusk hover:border-ice transition-colors">
+                        <h4 class="text-2xl font-bold text-moon mb-1">KICKBOXING & MMA</h4>
+                        <p class="text-xs font-mono text-mist uppercase mb-4">Full Combat Integration</p>
+                        <div class="space-y-2 font-mono text-sm text-mist border-t border-b border-line py-4 mb-4">
+                            <div class="flex justify-between"><span>1 Month</span> <span class="font-bold text-moon">₹4,999</span></div>
+                            <div class="flex justify-between"><span>3 Months</span> <span class="font-bold text-moon">₹12,999</span></div>
+                            <div class="flex justify-between"><span>6 Months</span> <span class="font-bold text-moon">₹19,999</span></div>
+                        </div>
+                        <p class="text-xs font-mono text-mist"><i class="fa-regular fa-calendar mr-1 text-ice"></i> Schedule: Mon / Wed / Fri</p>
+                        <p class="text-xs font-mono text-mist"><i class="fa-regular fa-clock mr-1 text-ice"></i> AM: 7:00 - 8:00 | PM: 8:00 - 9:00</p>
+                    </div>
+                    <div class="elite-border p-6 relative flex flex-col justify-between wolf-glow">
+                        <div>
+                            <h4 class="text-2xl font-bold text-ice mb-1">ELITE ANNUAL PACKAGE</h4>
+                            <p class="text-xs font-mono text-mist mb-4">Best for serious fighters.</p>
+                            <p class="text-4xl font-oswald font-bold text-moon mb-2">₹34,999</p>
+                            <p class="text-xs font-mono text-mist">Full access to all combat programs for 12 months.</p>
+                        </div>
+                        <a href="https://wa.me/917093772127?text=Hi,%20I%20am%20interested%20in%20the%20Elite%20Annual%20Combat%20Package." target="_blank" class="mt-6 block text-center bg-gradient-to-r from-moon to-ice text-night font-oswald font-bold py-3 hover:brightness-110 transition">GET ELITE ACCESS</a>
+                    </div>
+                </div>
             </div>
-            <span class="adm-fee">₹500</span>
-        </div>
-        <div class="pol-box">
-            <h4><i class="fa-solid fa-triangle-exclamation" style="margin-right:4px"></i> Policy Notice</h4>
-            <p>• All fees are strictly <strong>Non-Refundable</strong> and <strong>Non-Transferable</strong>.</p>
-            <p>• Participation implies consent to academy rules.</p>
-        </div>
-    </div>
-</div>
-</section>
 
-<!-- ===== CTA BANNER ===== -->
-<section class="cta-banner">
-    <div class="reveal-container" style="max-width:620px;margin:0 auto">
-        <h2><span class="reveal-line">Your first class is free.</span><span class="reveal-line">No contracts. No pressure.</span><span class="reveal-line" style="opacity:.88">Just results.</span></h2>
-    </div>
-    <div data-aos="fade-up" style="margin-top:28px"><a href="#contact" class="btn btn-navy" style="font-size:17px;padding:16px 44px">Book Free Class</a></div>
-</section>
-
-<!-- ===== CONTACT ===== -->
-<section id="contact" class="contact-bg">
-    <div class="contact-grid">
-        <div class="contact-info">
-            <h2 data-aos="fade-up">Step Into <span class="coral">The Gym</span></h2>
-            <div class="ci" data-aos="fade-up"><i class="fa-solid fa-location-dot"></i><div><h4>Academy Address</h4><p>Near MLA Colony, Syed Nagar 2, Road No. 12, Banjara Hills, Hyderabad, Telangana – 500034</p><a href="https://maps.app.goo.gl/VEPt8Wo6xeogy8PBA" target="_blank" class="link">Get Directions →</a></div></div>
-            <div class="ci" data-aos="fade-up"><i class="fa-brands fa-whatsapp"></i><div><h4>WhatsApp / Call</h4><p><a href="https://wa.me/917093772127" target="_blank" style="color:var(--coral);font-weight:600">+91 70937 72127</a> (Mohd Amir)</p></div></div>
-            <div class="ci" data-aos="fade-up"><i class="fa-solid fa-envelope"></i><div><h4>Email</h4><p><a href="mailto:wolfmmafitness1@gmail.com" style="color:var(--coral);font-weight:600">wolfmmafitness1@gmail.com</a></p></div></div>
-            <div class="ci" data-aos="fade-up"><i class="fa-solid fa-clock"></i><div><h4>Timings</h4><p>Mon–Sat: 5 AM – 11 AM | 5 PM – 11 PM<br>Sunday: Closed</p></div></div>
-            <div class="c-map" data-aos="fade-up"><iframe title="Map" src="https://www.google.com/maps?q=17.4071212,78.4338152&z=15&output=embed" loading="lazy"></iframe></div>
-        </div>
-        <div data-aos="fade-left">
-            <div class="form-card">
-                <h3>Book a <span class="coral">Free Trial</span></h3>
-                <p class="sub">Fill this out — opens a pre-written WhatsApp message.</p>
-                <form id="trial-form">
-                    <div class="fg"><label>Full Name</label><input type="text" id="name" placeholder="Your name"><p class="err" id="name-err">Please enter your name.</p></div>
-                    <div class="fg"><label>Program</label><select id="program"></select></div>
-                    <div class="fg"><label>Time Slot</label><select id="timeslot"><option value="Morning (5:00 AM - 11:00 AM)">Morning (5 AM – 11 AM)</option><option value="Evening (5:00 PM - 11:00 PM)">Evening (5 PM – 11 PM)</option></select></div>
-                    <button type="submit" class="form-submit"><i class="fa-brands fa-whatsapp"></i> Book Now via WhatsApp</button>
-                </form>
+            <!-- Strength & Policy -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="border border-line p-6 bg-dusk">
+                    <h4 class="text-xl font-bold text-moon mb-4"><i class="fa-solid fa-dumbbell text-ice mr-2"></i> STRENGTH TRAINING & CONDITIONING</h4>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs sm:text-sm text-left font-mono text-mist">
+                            <thead class="text-ice border-b border-line">
+                                <tr><th class="py-3 px-2">DURATION</th><th class="py-3 px-2">SINGLE</th><th class="py-3 px-2">COUPLE</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-line/60"><td class="py-3 px-2 text-moon font-bold">1 Month</td><td class="py-3 px-2">₹2,999</td><td class="py-3 px-2">₹4,999</td></tr>
+                                <tr class="border-b border-line/60"><td class="py-3 px-2 text-moon font-bold">3 Months</td><td class="py-3 px-2">₹6,999</td><td class="py-3 px-2">₹11,999</td></tr>
+                                <tr class="border-b border-line/60"><td class="py-3 px-2 text-moon font-bold">6 Months</td><td class="py-3 px-2">₹9,999</td><td class="py-3 px-2">₹17,999</td></tr>
+                                <tr><td class="py-3 px-2 text-moon font-bold">1 Year</td><td class="py-3 px-2">₹14,999</td><td class="py-3 px-2">₹25,999</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="border border-line p-6 flex justify-between items-center bg-dusk">
+                        <div>
+                            <h4 class="font-bold text-lg text-moon">ONE-TIME ADMISSION FEE</h4>
+                            <p class="text-xs font-mono text-mist">Required for new enrollments.</p>
+                        </div>
+                        <p class="text-3xl font-oswald font-bold text-ice">₹500</p>
+                    </div>
+                    <div class="border border-line p-6 bg-dusk h-full">
+                        <h4 class="font-bold text-lg mb-2 text-ice"><i class="fa-solid fa-triangle-exclamation mr-2"></i> POLICY NOTICE</h4>
+                        <ul class="text-xs font-mono text-mist space-y-2">
+                            <li>• All fees paid are strictly <strong class="text-moon">Non-Refundable</strong> and <strong class="text-moon">Non-Transferable</strong>.</li>
+                            <li>• Participation implies consent to academy rules.</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- ===== FOOTER ===== -->
-<footer class="footer">
-    <p class="footer-brand">WOLF <span class="coral">MMA</span></p>
-    <p class="footer-copy">&copy; 2016 Wolf MMA Fitness Academy, Hyderabad.</p>
-    <div class="footer-socials">
-        <a href="https://wa.me/917093772127" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-        <a href="https://www.instagram.com/wolf_mma_fitness/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.youtube.com/@Ak.mma.fitness" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-        <a href="mailto:wolfmmafitness1@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-    </div>
-</footer>
+    <!-- Timings Section -->
+    <section id="schedule" class="py-20 bg-night night-sky border-b border-line">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl sm:text-6xl font-bold tracking-tighter mb-12 border-l-4 border-ice pl-4 text-moon">GYM <span class="text-ice">TIMINGS</span></h2>
 
-<!-- ===== SCRIPTS ===== -->
-<script>
-(()=>{
-    const WA='917093772127';
-    const waLink=m=>`https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <div class="border border-line p-8 bg-dusk text-center hover:border-ice transition-colors">
+                    <i class="fa-solid fa-sun text-4xl text-ice mb-4"></i>
+                    <p class="font-mono text-mist tracking-widest mb-2">MON – SAT</p>
+                    <h3 class="font-bold text-2xl text-moon mb-4">MORNING SLOT</h3>
+                    <p class="text-3xl font-oswald font-bold text-ice">5:00 AM – 11:00 AM</p>
+                </div>
+                <div class="border border-line p-8 bg-dusk text-center hover:border-ice transition-colors">
+                    <i class="fa-solid fa-moon text-4xl text-ice mb-4"></i>
+                    <p class="font-mono text-mist tracking-widest mb-2">MON – SAT</p>
+                    <h3 class="font-bold text-2xl text-moon mb-4">EVENING SLOT</h3>
+                    <p class="text-3xl font-oswald font-bold text-ice">5:00 PM – 11:00 PM</p>
+                </div>
+            </div>
 
-    // Nav
-    const menuBtn=document.getElementById('menu-btn'),navLinks=document.getElementById('nav-links');
-    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
-    document.querySelectorAll('#nav-links a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+            <div id="sunday-closed" class="bg-dusk text-moon p-6 text-center border border-ice/40">
+                <h3 class="font-bold text-2xl tracking-widest"><i class="fa-solid fa-lock mr-2 text-ice"></i> SUNDAY: CLOSED</h3>
+            </div>
+        </div>
+    </section>
 
-    // Scroll progress
-    const bar=document.getElementById('progress');
-    window.addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${h>0?scrollY/h:0})`},{passive:true});
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-night night-sky">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 border border-line bg-midnight/60 p-8">
+                <div>
+                    <h2 class="text-4xl sm:text-5xl font-bold tracking-tighter mb-8 text-moon">STEP INTO<br><span class="text-ice">THE GYM</span></h2>
+                    <div class="space-y-6 font-mono text-sm">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-location-dot text-ice text-2xl mt-1 mr-4 w-6 text-center"></i>
+                            <div>
+                                <h4 class="font-bold text-moon text-lg mb-1">ACADEMY ADDRESS</h4>
+                                <p class="text-mist mb-2">Near MLA Colony, Syed Nagar 2, Road No. 12, Banjara Hills, Hyderabad, Telangana – 500034</p>
+                                <a href="https://maps.app.goo.gl/VEPt8Wo6xeogy8PBA" target="_blank" class="text-ice font-bold border-b border-ice hover:text-moon hover:border-moon">GET DIRECTIONS</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-phone text-ice text-2xl mt-1 mr-4 w-6 text-center"></i>
+                            <div>
+                                <h4 class="font-bold text-moon text-lg mb-1">CALL / WHATSAPP</h4>
+                                <p class="text-mist">+91 70937 72127 (Mohd Amir)</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-clock text-ice text-2xl mt-1 mr-4 w-6 text-center"></i>
+                            <div>
+                                <h4 class="font-bold text-moon text-lg mb-1">TIMINGS</h4>
+                                <p class="text-mist">Mon-Sat: 5:00 AM – 11:00 AM | 5:00 PM – 11:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 h-48 w-full border border-line p-1">
+                        <iframe title="Map" src="https://www.google.com/maps?q=17.4071212,78.4338152&z=15&output=embed" class="w-full h-full" style="border:0" loading="lazy"></iframe>
+                    </div>
+                </div>
 
-    // Nav auto-hide
-    let lastY=0;const nav=document.querySelector('.nav');
-    window.addEventListener('scroll',()=>{nav.style.transform=scrollY>300&&scrollY>lastY?'translateY(-100%)':'translateY(0)';lastY=scrollY},{passive:true});
+                <div class="bg-dusk p-6 sm:p-8 border border-line">
+                    <h3 class="text-2xl font-bold mb-2 text-moon">BOOK A <span class="text-ice">FREE TRIAL</span></h3>
+                    <p class="font-mono text-xs text-mist mb-6">Fill this out to open a pre-written WhatsApp message.</p>
+                    <form id="trial-form" class="space-y-4 font-mono text-sm">
+                        <div>
+                            <label for="name" class="block text-moon font-bold mb-2">FULL NAME</label>
+                            <input type="text" id="name" class="w-full bg-night border border-line p-3 text-moon placeholder-mist/50 focus:outline-none focus:border-ice" placeholder="Enter name">
+                            <p id="name-error" class="hidden text-ice mt-1 font-bold">Please enter your name.</p>
+                        </div>
+                        <div>
+                            <label for="program" class="block text-moon font-bold mb-2">PROGRAM</label>
+                            <select id="program" class="w-full bg-night border border-line p-3 text-moon focus:outline-none focus:border-ice"></select>
+                        </div>
+                        <div>
+                            <label for="timeslot" class="block text-moon font-bold mb-2">TIME SLOT</label>
+                            <select id="timeslot" class="w-full bg-night border border-line p-3 text-moon focus:outline-none focus:border-ice">
+                                <option value="Morning (5:00 AM - 11:00 AM)">Morning (5AM - 11AM)</option>
+                                <option value="Evening (5:00 PM - 11:00 PM)">Evening (5PM - 11PM)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-moon text-night border-2 border-moon font-oswald font-bold text-xl py-4 tracking-widest mt-4 hover:bg-ice hover:border-ice fight-btn flex items-center justify-center">
+                            <i class="fa-brands fa-whatsapp mr-2"></i> BOOK NOW
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    // Open/closed badge
-    function gymStatus(){
-        const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
-        const g=t=>p.find(x=>x.type===t).value;
-        const day=g('weekday'),mins=(+g('hour')%24)*60+ +g('minute');
-        const open=day!=='Sun'&&((mins>=300&&mins<660)||(mins>=1020&&mins<1380));
-        let note;
-        if(open)note=mins<660?'till 11 AM':'till 11 PM';
-        else if(day==='Sun'||(day==='Sat'&&mins>=1380))note='opens Mon 5 AM';
-        else if(mins<300)note='opens 5 AM';
-        else if(mins<1020)note='opens 5 PM';
-        else note='opens 5 AM tomorrow';
-        return{open,note};
-    }
-    function renderBadges(){
-        const{open,note}=gymStatus();
-        document.querySelectorAll('.badge-live').forEach(b=>{
-            b.style.color=open?'#25D366':'#7A8A9B';
-            b.innerHTML=`<span class="dot"></span>${open?'OPEN NOW':'CLOSED'} · ${note.toUpperCase()}`;
+    <!-- Footer -->
+    <footer class="bg-night border-t border-line py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-oswald font-bold tracking-widest text-moon mb-4">WOLF <span class="text-ice">MMA</span></h2>
+            <p class="font-mono text-xs text-mist/70 mb-4">&copy; 2016 Wolf MMA Fitness Academy, Hyderabad.</p>
+            <div class="flex justify-center space-x-4">
+                <a href="https://wa.me/917093772127" class="text-mist hover:text-ice" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-xl"></i></a>
+                <a href="https://www.instagram.com/wolf_mma_fitness/" class="text-mist hover:text-ice" aria-label="Instagram"><i class="fa-brands fa-instagram text-xl"></i></a>
+                <a href="https://www.youtube.com/@Ak.mma.fitness" class="text-mist hover:text-ice" aria-label="YouTube"><i class="fa-brands fa-youtube text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= SITE LOGIC ================= -->
+    <script>
+        const WA_NUMBER = '917093772127';
+        const waLink = (msg) => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+
+        // Mobile menu
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+        // Pricing toggle
+        const btnSingle = document.getElementById('toggle-single');
+        const btnCouple = document.getElementById('toggle-couple');
+        const priceDisplays = document.querySelectorAll('.price-display');
+        const typeDisplays = document.querySelectorAll('.type-display');
+
+        function setPricingMode(mode) {
+            const on = mode === 'single' ? btnSingle : btnCouple;
+            const off = mode === 'single' ? btnCouple : btnSingle;
+            on.classList.add('bg-moon', 'text-night');
+            on.classList.remove('text-moon', 'hover:bg-dusk');
+            off.classList.remove('bg-moon', 'text-night');
+            off.classList.add('text-moon', 'hover:bg-dusk');
+            priceDisplays.forEach(el => el.textContent = el.getAttribute('data-' + mode));
+            typeDisplays.forEach(el => el.textContent = mode.toUpperCase());
+        }
+        btnSingle.addEventListener('click', () => setPricingMode('single'));
+        btnCouple.addEventListener('click', () => setPricingMode('couple'));
+
+        // Programs
+        const programs = [
+            { name: 'MMA', icon: 'fa-hand-fist', desc: 'Striking, wrestling and submission grappling combined.', link: 'program-mma.html' },
+            { name: 'BJJ / Wrestling', icon: 'fa-people-arrows', desc: 'Leverage, joint locks, takedowns and chokeholds.', link: 'program-bjj.html' },
+            { name: 'Kickboxing / Muay Thai', icon: 'fa-bolt', desc: 'Punches, kicks, knees and elbows. Build power.', link: 'program-kickboxing.html' },
+            { name: 'Karate / Kung Fu', icon: 'fa-yin-yang', desc: 'Traditional forms, discipline and technique.', link: 'program-karate.html' },
+            { name: 'Gymnastic / Parkour', icon: 'fa-person-running', desc: 'Body control, flips, vaults, and agility.', link: 'program-parkour.html' },
+            { name: 'Strength / Conditioning', icon: 'fa-dumbbell', desc: 'Functional strength and body shaping.', link: 'program-strength.html' },
+            { name: 'Calisthenics', icon: 'fa-child-reaching', desc: 'Build strength using your own bodyweight.', link: 'program-calisthenics.html' },
+            { name: 'Boxing', icon: 'fa-hand-back-fist', desc: 'Footwork, combinations, defense and bag work.', link: 'program-boxing.html' },
+            { name: 'Personal Training', icon: 'fa-user-check', desc: 'A plan built around your goals, 1-on-1.', link: 'program-personal-training.html' },
+            { name: 'Kids Self-Defense', icon: 'fa-children', desc: 'Confidence, discipline, and self-defense.', link: 'program-kids.html' },
+            { name: 'Online Training', icon: 'fa-laptop', desc: 'Train from home with live virtual classes and personalized coaching.', link: 'program-online.html' }
+        ];
+
+        const grid = document.getElementById('programs-grid');
+        const programSelect = document.getElementById('program');
+
+        programs.forEach((p) => {
+            const msg = `Hello! I am interested in ${p.name}.`;
+            grid.insertAdjacentHTML('beforeend', `
+                <div class="group border-b border-r border-line p-6 bg-night/40 hover:bg-dusk hover:shadow-[inset_0_3px_0_0_#9DB8FF] transition-all flex flex-col justify-between">
+                    <div>
+                        <i class="fa-solid ${p.icon} text-3xl text-ice mb-4 transition-transform duration-300 group-hover:scale-125"></i>
+                        <h3 class="text-2xl font-bold text-moon mb-2">${p.name}</h3>
+                        <p class="font-mono text-sm text-mist mb-6">${p.desc}</p>
+                    </div>
+                    <div class="flex gap-4 font-oswald font-bold text-sm">
+                        <a href="${p.link}" class="text-moon hover:text-ice transition-colors">DETAILS <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                        <a href="${waLink(msg)}" target="_blank" class="text-ice hover:text-moon transition-colors">ENQUIRE</a>
+                    </div>
+                </div>`);
+            const opt = document.createElement('option');
+            opt.value = p.name;
+            opt.textContent = p.name;
+            programSelect.appendChild(opt);
         });
-    }
-    renderBadges();setInterval(renderBadges,60000);
 
-    // Program select
-    const programs=['MMA','BJJ / Wrestling','Kickboxing / Muay Thai','Karate / Kung Fu','Gymnastic / Parkour','Strength / Conditioning','Calisthenics','Boxing','Personal Training','Kids Self-Defense','Online Training'];
-    const sel=document.getElementById('program');
-    programs.forEach(p=>{const o=document.createElement('option');o.value=p;o.textContent=p;sel.appendChild(o)});
+        // Form submit → WhatsApp
+        const form = document.getElementById('trial-form');
+        const nameInput = document.getElementById('name');
+        const nameError = document.getElementById('name-error');
+        nameInput.addEventListener('input', () => nameError.classList.add('hidden'));
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = nameInput.value.trim();
+            if (!name) { nameError.classList.remove('hidden'); nameInput.focus(); return; }
+            const program = programSelect.value;
+            const slot = document.getElementById('timeslot').value;
+            const msg = `Hello Wolf MMA! My name is ${name}. I would like to book a free trial for ${program}. Preferred slot: ${slot}.`;
+            window.open(waLink(msg), '_blank', 'noopener');
+            form.reset();
+        });
+    </script>
 
-    // Form
-    const form=document.getElementById('trial-form'),nameIn=document.getElementById('name'),nameErr=document.getElementById('name-err');
-    nameIn.addEventListener('input',()=>nameErr.style.display='none');
-    form.addEventListener('submit',e=>{
-        e.preventDefault();const n=nameIn.value.trim();
-        if(!n){nameErr.style.display='block';nameIn.focus();return}
-        window.open(waLink(`Hello Wolf MMA! My name is ${n}. I would like to book a free trial for ${sel.value}. Preferred slot: ${document.getElementById('timeslot').value}.`),'_blank','noopener');
-        form.reset();
-    });
+    <!-- ================= MOTION LIBRARIES ================= -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js"></script>
 
-    // Stacking cards — bury effect (desktop only)
-    function initStack(){
-        if(innerWidth<769)return;
-        const handler=()=>{
-            document.querySelectorAll('.stack-list').forEach(section=>{
-                const items=[...section.querySelectorAll('.stack-item')];
-                items.forEach((item,i)=>{
-                    const inner=item.querySelector('.card-inner'),next=items[i+1];
-                    if(!next){inner.classList.remove('buried');return}
-                    inner.classList.toggle('buried',next.getBoundingClientRect().top-item.getBoundingClientRect().top<60);
-                });
+    <!-- ================= MOTION ================= -->
+    <script>
+    (() => {
+        const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const finePointer  = matchMedia('(hover: hover) and (pointer: fine)').matches;
+        const NAV_H = 84;
+
+        /* ---------- 1. LIVE OPEN / CLOSED BADGE (always IST) ---------- */
+        function gymStatus() {
+            const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', weekday: 'short',
+                hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+            const get = t => parts.find(p => p.type === t).value;
+            const day = get('weekday'), mins = (+get('hour') % 24) * 60 + +get('minute');
+            const open = day !== 'Sun' && ((mins >= 300 && mins < 660) || (mins >= 1020 && mins < 1380));
+            let note;
+            if (open) note = mins < 660 ? 'till 11 AM' : 'till 11 PM';
+            else if (day === 'Sun' || (day === 'Sat' && mins >= 1380)) note = 'opens Mon 5 AM';
+            else if (mins < 300) note = 'opens 5 AM';
+            else if (mins < 1020) note = 'opens 5 PM';
+            else note = 'opens 5 AM tomorrow';
+            return { open, note };
+        }
+        function renderBadges() {
+            const { open, note } = gymStatus();
+            document.querySelectorAll('.open-badge').forEach(b => {
+                b.style.color = open ? '#9DB8FF' : '#9AA8C2';
+                b.innerHTML = `<span class="pulse"></span>${open ? 'OPEN NOW' : 'CLOSED'} · ${note.toUpperCase()}`;
             });
+        }
+        document.querySelector('#home .inline-block').insertAdjacentHTML('afterend', '<div class="open-badge hero-badge"></div>');
+        document.querySelector('#schedule h2').insertAdjacentHTML('afterend', '<div class="open-badge sched-badge"></div>');
+        renderBadges();
+        setInterval(renderBadges, 60000);
+
+        if (reduceMotion || !window.gsap || !window.Lenis) { document.documentElement.classList.remove('js-motion'); return; }
+        gsap.registerPlugin(ScrollTrigger, SplitText);
+
+        /* ---------- 2. SMOOTH SCROLL, PROGRESS BAR, NAV ---------- */
+        const lenis = new Lenis({ lerp: 0.1 });
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add(t => lenis.raf(t * 1000));
+        gsap.ticker.lagSmoothing(0);
+
+        const menu = document.getElementById('mobile-menu');
+        document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+            const target = document.querySelector(a.getAttribute('href'));
+            if (!target) return;
+            e.preventDefault();
+            menu.classList.add('hidden');
+            lenis.scrollTo(target, { offset: -NAV_H, duration: 1.4 });
+        }));
+
+        document.body.insertAdjacentHTML('afterbegin', '<div id="scroll-progress"></div>');
+        gsap.to('#scroll-progress', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.3 } });
+
+        const nav = document.querySelector('nav');
+        let navHidden = false;
+        lenis.on('scroll', ({ scroll, direction }) => {
+            const hide = direction === 1 && scroll > 300 && menu.classList.contains('hidden');
+            if (hide !== navHidden) {
+                navHidden = hide;
+                gsap.to(nav, { yPercent: hide ? -100 : 0, duration: 0.35, ease: 'power2.out' });
+            }
+        });
+
+        /* ---------- 3. SCROLL ANIMATIONS ---------- */
+        document.fonts.ready.then(() => {
+
+            // Hero intro
+            const heroContent = document.querySelector('#home > .relative.z-10');
+            gsap.set(heroContent, { visibility: 'visible' });
+            const h1 = new SplitText('#home h1', { type: 'words,chars' });
+            gsap.timeline({ defaults: { ease: 'power4.out' } })
+                .from('#home .w-40', { scale: 0, rotate: -25, duration: 0.9, ease: 'back.out(1.8)' })
+                .from('#home .inline-block, #home .hero-badge', { y: 20, opacity: 0, stagger: 0.1, duration: 0.5 }, '-=0.4')
+                .from(h1.chars, { yPercent: 110, rotate: 6, opacity: 0, stagger: 0.025, duration: 0.7 }, '-=0.2')
+                .from('#home h1 + p, #home h1 ~ div > a', { y: 30, opacity: 0, stagger: 0.12, duration: 0.6 }, '-=0.4');
+
+            // Hero scroll-out
+            gsap.to('#home video', { scale: 1.25, ease: 'none',
+                scrollTrigger: { trigger: '#home', start: 'top top', end: 'bottom top', scrub: true } });
+            gsap.to(heroContent, { yPercent: 30, opacity: 0, ease: 'none',
+                scrollTrigger: { trigger: '#home', start: 'top top', end: 'bottom top', scrub: true } });
+
+            // Stats counters
+            gsap.from('#stats .stat', { y: 40, opacity: 0, stagger: 0.1, duration: 0.6, ease: 'power3.out',
+                scrollTrigger: { trigger: '#stats', start: 'top 85%' } });
+            document.querySelectorAll('.count').forEach(el => {
+                const o = { v: 0 };
+                el.textContent = '0';
+                gsap.to(o, { v: +el.dataset.to, duration: 1.8, ease: 'power2.out',
+                    scrollTrigger: { trigger: el, start: 'top 90%' },
+                    onUpdate: () => (el.textContent = Math.round(o.v)) });
+            });
+
+            // About paragraph – word-by-word light-up
+            const aboutP = new SplitText('#about h2 + p', { type: 'words' });
+            gsap.from(aboutP.words, { opacity: 0.12, stagger: 0.05, ease: 'none',
+                scrollTrigger: { trigger: '#about h2 + p', start: 'top 85%', end: 'bottom 45%', scrub: true } });
+            gsap.from('#about .grid-cols-2 > div, #about li', { y: 40, opacity: 0, stagger: 0.1, duration: 0.6,
+                ease: 'power3.out', scrollTrigger: { trigger: '#about .grid-cols-2', start: 'top 85%' } });
+
+            // Head coach card
+            const amirCard = document.querySelector('.amir-card');
+            gsap.from(amirCard, { x: 120, rotate: 4, opacity: 0, duration: 1, ease: 'power3.out',
+                scrollTrigger: { trigger: amirCard, start: 'top 80%' } });
+            gsap.fromTo(amirCard.querySelector('img'), { yPercent: -10, scale: 1.2 },
+                { yPercent: 10, scale: 1.2, ease: 'none', scrollTrigger: { trigger: amirCard, scrub: true } });
+
+            // GALLERY – 3D fly-through
+            (() => {
+                const section = document.getElementById('gallery');
+                const stage   = section.querySelector('.g3d-stage');
+                const cards   = [...section.querySelectorAll('.g3d-card')];
+                const title   = section.querySelector('.g3d-title');
+                const num     = document.getElementById('g3d-num');
+
+                const SPACING = 900;     // depth gap between photos (bigger = more space)
+                const START   = -700;    // where the first photo starts
+                const FAR = -4200, NEAR = 250, GONE = 750;
+                const travel  = -(START - (cards.length - 1) * SPACING);   // ends with last photo in focus
+                // [x share of screen, y share of screen, tilt in degrees]
+                const pattern = [[-0.30, -0.10, 20], [0.30, 0.12, -18], [0, 0, 0]];
+                let layout = [];
+
+                const computeLayout = () => {
+                    const m = innerWidth < 768;
+                    layout = cards.map((c, i) => {
+                        const [px, py, ry] = pattern[i % pattern.length];
+                        return { x: px * innerWidth * (m ? 0.45 : 1), y: py * innerHeight * (m ? 0.7 : 1),
+                                 ry: m ? ry * 0.5 : ry, z0: START - i * SPACING };
+                    });
+                };
+
+                const render = p => {
+                    const cam = p * travel;
+                    cards.forEach((c, i) => {
+                        const L = layout[i], z = L.z0 + cam;
+                        let o = 1;
+                        if (z > NEAR) o = 1 - (z - NEAR) / (GONE - NEAR);          // flying past → fade out
+                        else if (z < FAR / 2) o = (z - FAR) / (FAR / 2 - FAR);     // far away → fade in
+                        o = Math.max(0, Math.min(1, o));
+                        c.style.opacity = o;
+                        c.style.visibility = o < 0.01 ? 'hidden' : 'visible';
+                        c.style.transform = `translate(-50%, -50%) translate3d(${L.x}px, ${L.y}px, ${z}px) rotateY(${L.ry}deg)`;
+                    });
+                    const active = Math.min(cards.length - 1, Math.max(0, Math.round((cam + START) / SPACING)));
+                    num.textContent = String(active + 1).padStart(2, '0');
+                    title.style.opacity = Math.max(0, 1 - p * 10);
+                    title.style.transform = `scale(${1 + p * 2})`;
+                };
+
+                const proxy = { p: 0 };
+                computeLayout();
+                render(0);
+                gsap.to(proxy, {
+                    p: 1, ease: 'none',
+                    onUpdate: () => render(proxy.p),
+                    scrollTrigger: {
+                        trigger: section, start: 'top top',
+                        end: () => '+=' + innerHeight * cards.length * 0.6,   // scroll length
+                        pin: true, scrub: 1, invalidateOnRefresh: true
+                    }
+                });
+                ScrollTrigger.addEventListener('refreshInit', computeLayout);
+                ScrollTrigger.addEventListener('refresh', () => render(proxy.p));
+
+                // Mouse parallax – whole scene tilts with the cursor
+                if (finePointer) {
+                    const tiltX = gsap.quickTo(stage, 'rotationX', { duration: 0.8, ease: 'power3' });
+                    const tiltY = gsap.quickTo(stage, 'rotationY', { duration: 0.8, ease: 'power3' });
+                    section.addEventListener('mousemove', e => {
+                        tiltY((e.clientX / innerWidth - 0.5) * 8);
+                        tiltX(-(e.clientY / innerHeight - 0.5) * 6);
+                    });
+                }
+            })();
+
+            // Section headings wipe in (gallery title excluded – it has its own effect)
+            gsap.utils.toArray('section:not(#gallery) h2').forEach(h => {
+                gsap.fromTo(h, { clipPath: 'inset(0 100% 0 0)', x: -30 },
+                    { clipPath: 'inset(0 0% 0 0)', x: 0, duration: 0.9, ease: 'power3.out',
+                      scrollTrigger: { trigger: h, start: 'top 85%' } });
+            });
+
+            // Cards rise in
+            const cardSel = '#programs-grid > div, #plans .grid > div, #schedule .grid > div';
+            gsap.set(cardSel, { opacity: 0, y: 60 });
+            ScrollTrigger.batch(cardSel, { start: 'top 90%', once: true,
+                onEnter: b => gsap.to(b, { opacity: 1, y: 0, stagger: 0.08, duration: 0.7, ease: 'power3.out' }) });
+            gsap.from('#sunday-closed', { scaleX: 0, duration: 0.8, ease: 'power4.out',
+                scrollTrigger: { trigger: '#sunday-closed', start: 'top 90%' } });
+
+            // Single / Couple price flip
+            ['toggle-single', 'toggle-couple'].forEach(id =>
+                document.getElementById(id).addEventListener('click', () =>
+                    gsap.fromTo('.price-display', { yPercent: -50, rotateX: 90, opacity: 0 },
+                        { yPercent: 0, rotateX: 0, opacity: 1, stagger: 0.06, duration: 0.45, ease: 'back.out(2)' })));
+
+            window.addEventListener('load', () => ScrollTrigger.refresh());
+        });
+
+        /* ---------- 4. CURSOR, CLAWS, MAGNETIC, TILT (mouse only) ---------- */
+        if (!finePointer) return;
+
+        document.documentElement.classList.add('has-cursor');
+        document.body.insertAdjacentHTML('beforeend', '<div class="c-ring"><span></span></div><div class="c-dot"></div>');
+        const dot = document.querySelector('.c-dot'), ring = document.querySelector('.c-ring'), label = ring.querySelector('span');
+        gsap.set([dot, ring], { xPercent: -50, yPercent: -50, opacity: 0 });
+        const dX = gsap.quickTo(dot, 'x', { duration: 0.08 }), dY = gsap.quickTo(dot, 'y', { duration: 0.08 });
+        const rX = gsap.quickTo(ring, 'x', { duration: 0.4, ease: 'power3' }), rY = gsap.quickTo(ring, 'y', { duration: 0.4, ease: 'power3' });
+        let shown = false;
+        const show = v => { if (shown !== v) { shown = v; gsap.to([dot, ring], { opacity: v ? 1 : 0, duration: 0.2 }); } };
+
+        addEventListener('mousemove', e => { show(true); dX(e.clientX); dY(e.clientY); rX(e.clientX); rY(e.clientY); });
+        document.addEventListener('mouseleave', () => show(false));
+        document.querySelectorAll('iframe').forEach(f => {
+            f.addEventListener('mouseenter', () => show(false));
+            f.addEventListener('mouseleave', () => show(true));
+        });
+        addEventListener('mousedown', () => gsap.to(ring, { scale: 0.8, duration: 0.15 }));
+        addEventListener('mouseup',   () => gsap.to(ring, { scale: 1, duration: 0.3, ease: 'back.out(3)' }));
+
+        const labelFor = el => {
+            const href = el.getAttribute('href') || '';
+            if (el.type === 'submit' || href === '#contact') return 'BOOK';
+            if (href.includes('wa.me')) return 'CHAT';
+            if (href.startsWith('tel:')) return 'CALL';
+            if (href.includes('maps')) return 'GO';
+            if (href.includes('instagram') || href.includes('youtube')) return 'FOLLOW';
+            return '';
         };
-        window.addEventListener('scroll',handler,{passive:true});handler();
-    }
-    initStack();
-    let resizeTimer;
-    window.addEventListener('resize',()=>{
-        clearTimeout(resizeTimer);
-        resizeTimer=setTimeout(()=>{document.querySelectorAll('.card-inner').forEach(c=>c.classList.remove('buried'));initStack()},200);
-    });
+        document.addEventListener('mouseover', e => {
+            const el = e.target.closest('a, button');
+            const txt = el ? labelFor(el) : '';
+            ring.classList.toggle('is-cta', !!txt);
+            ring.classList.toggle('is-hover', !!el && !txt);
+            label.textContent = txt;
+        });
 
-    // Choreography
-    document.querySelectorAll('.choreo').forEach(el=>{setTimeout(()=>el.classList.add('in'),400+(parseInt(el.dataset.delay||0))*250)});
+        // Wolf-claw slash on click (moonlight colours)
+        addEventListener('click', e => {
+            const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            s.setAttribute('viewBox', '0 0 60 60');
+            s.setAttribute('class', 'claw');
+            const cols = ['#E8EEF8', '#9DB8FF', '#E8EEF8'];
+            s.innerHTML = [0, 15, 30].map((o, i) =>
+                `<path d="M${18 + o} 4 Q${10 + o} 30 ${4 + o} 56" fill="none" stroke="${cols[i]}" stroke-width="3.5" stroke-linecap="round"/>`).join('');
+            s.style.left = e.clientX - 30 + 'px';
+            s.style.top  = e.clientY - 30 + 'px';
+            s.style.filter = 'drop-shadow(0 0 6px rgba(157,184,255,.8))';
+            document.body.appendChild(s);
+            gsap.timeline({ onComplete: () => s.remove() })
+                .fromTo(s.querySelectorAll('path'), { strokeDasharray: 70, strokeDashoffset: 70 },
+                    { strokeDashoffset: 0, duration: 0.18, stagger: 0.04, ease: 'power2.in' })
+                .to(s, { opacity: 0, y: 10, duration: 0.5, delay: 0.25 });
+        });
 
-    // AOS
-    const aosObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');aosObs.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-    document.querySelectorAll('[data-aos]').forEach(el=>aosObs.observe(el));
+        // Magnetic main buttons
+        const clamp = gsap.utils.clamp(-14, 14);
+        document.querySelectorAll('.fight-btn').forEach(b => {
+            b.addEventListener('mousemove', e => {
+                const r = b.getBoundingClientRect();
+                gsap.to(b, { x: clamp((e.clientX - r.left - r.width / 2) * 0.3),
+                             y: clamp((e.clientY - r.top - r.height / 2) * 0.3), duration: 0.3 });
+            });
+            b.addEventListener('mouseleave', () => gsap.to(b, { x: 0, y: 0, duration: 0.6, ease: 'elastic.out(1, 0.4)' }));
+        });
 
-    // Reveal text
-    const revObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.reveal-line').forEach((l,i)=>setTimeout(()=>l.classList.add('visible'),i*300));revObs.unobserve(e.target)}})},{threshold:.3});
-    document.querySelectorAll('.reveal-container').forEach(c=>revObs.observe(c));
-
-    // Stat counters
-    const cObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.to;let cur=0;const step=Math.ceil(to/40);const id=setInterval(()=>{cur+=step;if(cur>=to){cur=to;clearInterval(id)}el.textContent=cur},40);cObs.unobserve(el)})},{threshold:.5});
-    document.querySelectorAll('.count').forEach(el=>cObs.observe(el));
-})();
-</script>
+        // 3D tilt on plan cards
+        document.querySelectorAll('#plans .grid > div').forEach(c => {
+            gsap.set(c, { transformPerspective: 900 });
+            c.addEventListener('mousemove', e => {
+                const r = c.getBoundingClientRect();
+                gsap.to(c, { rotateY: ((e.clientX - r.left) / r.width - 0.5) * 10,
+                             rotateX: -((e.clientY - r.top) / r.height - 0.5) * 10, duration: 0.4 });
+            });
+            c.addEventListener('mouseleave', () => gsap.to(c, { rotateX: 0, rotateY: 0, duration: 0.6, ease: 'power3.out' }));
+        });
+    })();
+    </script>
 </body>
 </html>
