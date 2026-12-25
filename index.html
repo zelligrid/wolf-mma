@@ -316,7 +316,7 @@
     <section id="stats" class="bg-dusk border-b border-line">
         <div class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
             <div class="stat"><p class="font-oswald text-5xl sm:text-6xl font-bold text-moon"><span class="count" data-to="15">15</span><span class="text-ice">+</span></p><p class="font-mono text-xs font-bold tracking-widest mt-2 text-mist">YEARS OF COACHING</p></div>
-            <div class="stat"><p class="font-oswald text-5xl sm:text-6xl font-bold text-moon"><span class="count" data-to="11">11</span></p><p class="font-mono text-xs font-bold tracking-widest mt-2 text-mist">PROGRAMS</p></div>
+            <div class="stat"><p class="font-oswald text-5xl sm:text-6xl font-bold text-moon"><span class="count" data-to="5">5</span></p><p class="font-mono text-xs font-bold tracking-widest mt-2 text-mist">PROGRAMS</p></div>
             <div class="stat"><p class="font-oswald text-5xl sm:text-6xl font-bold text-moon"><span class="count" data-to="5">5</span></p><p class="font-mono text-xs font-bold tracking-widest mt-2 text-mist">EXPERT COACHES</p></div>
             <div class="stat"><p class="font-oswald text-5xl sm:text-6xl font-bold text-moon"><span class="count" data-to="6">6</span></p><p class="font-mono text-xs font-bold tracking-widest mt-2 text-mist">DAYS A WEEK</p></div>
         </div>
@@ -715,18 +715,12 @@
         btnCouple.addEventListener('click', () => setPricingMode('couple'));
 
         // Programs
-        const programs = [
-            { name: 'MMA', icon: 'fa-hand-fist', desc: 'Striking, wrestling and submission grappling combined.', link: 'program-mma.html' },
-            { name: 'BJJ / Wrestling', icon: 'fa-people-arrows', desc: 'Leverage, joint locks, takedowns and chokeholds.', link: 'program-bjj.html' },
-            { name: 'Kickboxing / Muay Thai', icon: 'fa-bolt', desc: 'Punches, kicks, knees and elbows. Build power.', link: 'program-kickboxing.html' },
-            { name: 'Karate / Kung Fu', icon: 'fa-yin-yang', desc: 'Traditional forms, discipline and technique.', link: 'program-karate.html' },
-            { name: 'Gymnastic / Parkour', icon: 'fa-person-running', desc: 'Body control, flips, vaults, and agility.', link: 'program-parkour.html' },
-            { name: 'Strength / Conditioning', icon: 'fa-dumbbell', desc: 'Functional strength and body shaping.', link: 'program-strength.html' },
-            { name: 'Calisthenics', icon: 'fa-child-reaching', desc: 'Build strength using your own bodyweight.', link: 'program-calisthenics.html' },
-            { name: 'Boxing', icon: 'fa-hand-back-fist', desc: 'Footwork, combinations, defense and bag work.', link: 'program-boxing.html' },
-            { name: 'Personal Training', icon: 'fa-user-check', desc: 'A plan built around your goals, 1-on-1.', link: 'program-personal-training.html' },
-            { name: 'Kids Self-Defense', icon: 'fa-children', desc: 'Confidence, discipline, and self-defense.', link: 'program-kids.html' },
-            { name: 'Online Training', icon: 'fa-laptop', desc: 'Train from home with live virtual classes and personalized coaching.', link: 'program-online.html' }
+               const programs = [
+            { name: 'MMA', icon: 'fa-hand-fist', desc: 'Our flagship. Striking, wrestling and submissions combined into one complete fighting system.', link: 'program-mma.html' },
+            { name: 'Boxing & Kickboxing', icon: 'fa-hand-back-fist', desc: 'Punches, kicks, knees and elbows. Build knockout power, footwork and head movement.', link: 'program-boxing.html' },
+            { name: 'BJJ & Wrestling', icon: 'fa-people-arrows', desc: 'Takedowns, ground control, joint locks and chokes. Dominate on the mat.', link: 'program-bjj.html' },
+            { name: 'Kids Martial Arts', icon: 'fa-children', desc: 'Confidence, discipline and self-defense for children. Ages 5–15.', link: 'program-kids.html' },
+            { name: 'Strength & Fitness', icon: 'fa-dumbbell', desc: 'Weights, calisthenics, conditioning and personal training. Build the body for combat or life.', link: 'program-strength.html' }
         ];
 
         const grid = document.getElementById('programs-grid');
