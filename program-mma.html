@@ -1,53 +1,418 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Vercel Speed Insights -->
-<script>
-  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-</script>
-<script defer src="/_vercel/speed-insights/script.js"></script>
-<!-- End Vercel Speed Insights -->
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MMA Training | Wolf MMA Fitness</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMA Training in Banjara Hills, Hyderabad | Wolf MMA Fitness Academy</title>
+    <meta name="description" content="Learn Mixed Martial Arts at Wolf MMA in Banjara Hills, Hyderabad. Striking, wrestling & submissions. ₹4,999/month. 15+ years coaching. Book a free trial.">
+    <meta name="theme-color" content="#05070D">
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
+    <link rel="canonical" href="https://www.wolfmmafitness.com/program-mma.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MMA Training in Banjara Hills, Hyderabad | Wolf MMA">
+    <meta property="og:description" content="Learn Mixed Martial Arts — striking, wrestling & submissions. ₹4,999/month. Book a free trial.">
+    <meta property="og:image" content="https://www.wolfmmafitness.com/gym-1.png">
+    <meta property="og:url" content="https://www.wolfmmafitness.com/program-mma.html">
+    <meta property="og:site_name" content="Wolf MMA Fitness Academy">
+    <meta property="og:locale" content="en_IN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MMA Training in Banjara Hills | Wolf MMA">
+    <meta name="twitter:description" content="Learn MMA — striking, wrestling & submissions. ₹4,999/month. Free trial available.">
+    <meta name="twitter:image" content="https://www.wolfmmafitness.com/gym-1.png">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"Course",
+      "name":"MMA Training Program",
+      "description":"Mixed Martial Arts training combining striking, wrestling and submission grappling. Suitable for beginners and advanced fighters.",
+      "provider":{
+        "@type":["SportsActivityLocation","ExerciseGym"],
+        "name":"Wolf MMA Fitness Academy",
+        "url":"https://www.wolfmmafitness.com",
+        "telephone":"+917093772127",
+        "address":{"@type":"PostalAddress","streetAddress":"Near MLA Colony, Syed Nagar 2, Road No. 12, Banjara Hills","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500034","addressCountry":"IN"}
+      },
+      "offers":[
+        {"@type":"Offer","name":"1 Month MMA","price":"4999","priceCurrency":"INR"},
+        {"@type":"Offer","name":"3 Months MMA","price":"12999","priceCurrency":"INR"},
+        {"@type":"Offer","name":"6 Months MMA","price":"19999","priceCurrency":"INR"}
+      ]
+    }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"What will I learn in MMA training at Wolf MMA?","acceptedAnswer":{"@type":"Answer","text":"You will learn striking (boxing, kicks, knees, elbows), wrestling takedowns and defense, and ground grappling including submissions and positional control. The program blends techniques from Muay Thai, Wrestling, and Brazilian Jiu-Jitsu."}},
+        {"@type":"Question","name":"Do I need experience to join MMA classes?","acceptedAnswer":{"@type":"Answer","text":"No. Most students at Wolf MMA start with zero martial arts experience. Coaches adapt drills to your level from day one."}},
+        {"@type":"Question","name":"How much does MMA training cost in Hyderabad?","acceptedAnswer":{"@type":"Answer","text":"MMA training at Wolf MMA costs ₹4,999 per month, ₹12,999 for 3 months, or ₹19,999 for 6 months. The Elite Annual Package covering all combat programs is ₹34,999."}},
+        {"@type":"Question","name":"What is the MMA class schedule?","acceptedAnswer":{"@type":"Answer","text":"MMA classes run Monday, Wednesday and Friday. Morning batch: 7:00–8:00 AM. Evening batch: 8:00–9:00 PM."}}
+      ]
+    }
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        night:    '#05070D',
+                        midnight: '#0A0F1C',
+                        dusk:     '#111829',
+                        line:     '#1E2840',
+                        moon:     '#E8EEF8',
+                        mist:     '#9AA8C2',
+                        ice:      '#9DB8FF',
+                    },
+                    fontFamily: {
+                        oswald: ['Oswald', 'sans-serif'],
+                        mono: ['Roboto Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Roboto Mono', monospace; background-color: #05070D; color: #E8EEF8; }
+        h1, h2, h3, h4, .font-oswald { font-family: 'Oswald', sans-serif; text-transform: uppercase; }
+        ::selection { background: #9DB8FF; color: #05070D; }
+        .fight-btn { transition: background-color .15s, color .15s, border-color .15s, box-shadow .25s; }
+        .fight-btn:hover { box-shadow: 0 0 30px rgba(157,184,255,.35); }
+        .night-glow { box-shadow: 0 0 40px rgba(157,184,255,.16); }
+        .night-sky {
+            background-image:
+                radial-gradient(1px 1px at 12% 18%, rgba(255,255,255,.5), transparent 60%),
+                radial-gradient(1px 1px at 68% 42%, rgba(255,255,255,.35), transparent 60%),
+                radial-gradient(1.5px 1.5px at 38% 76%, rgba(157,184,255,.5), transparent 60%),
+                radial-gradient(1px 1px at 86% 88%, rgba(255,255,255,.3), transparent 60%);
+            background-size: 420px 420px;
+        }
+        .elite-border { border: 2px solid transparent;
+            background: linear-gradient(#111829, #111829) padding-box,
+                        linear-gradient(135deg, #E8EEF8, #9DB8FF, #1E2840) border-box; }
+    </style>
 </head>
-<body class="bg-[#0b0f19] text-gray-100 font-sans antialiased">
-    <!-- Nav -->
-    <nav class="bg-[#131c2e] border-b border-gray-800 sticky top-0 z-50 p-4">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <a href="index.html" class="flex items-center space-x-3">
-                <img src="logo.jpeg" alt="Logo" class="w-12 h-12 rounded bg-black">
-                <span class="text-xl font-black uppercase text-white">WOLF MMA</span>
-            </a>
-            <a href="index.html" class="text-sm font-bold hover:text-amber-500"><i class="fa-solid fa-arrow-left mr-2"></i> Back to Home</a>
+<body class="bg-night text-moon antialiased">
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/917093772127?text=Hi,%20I%20am%20interested%20in%20MMA%20Training." target="_blank" rel="noopener" aria-label="WhatsApp"
+       class="fixed bottom-5 right-5 z-50 w-14 h-14 bg-moon text-night flex items-center justify-center hover:bg-ice transition-colors night-glow">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-40 bg-night/85 backdrop-blur-md border-b border-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="/" class="flex items-center space-x-4">
+                    <div class="w-12 h-12 shrink-0 bg-dusk border border-line p-1">
+                        <img src="logo.jpeg" alt="Wolf MMA Logo" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-2xl sm:text-3xl font-oswald font-bold tracking-widest text-moon leading-none">WOLF <span class="text-ice">MMA</span></span>
+                </a>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-oswald tracking-widest text-mist">
+                    <a href="/" class="hover:text-ice transition-colors">HOME</a>
+                    <a href="/#about" class="hover:text-ice transition-colors">ABOUT</a>
+                    <a href="/#programs" class="hover:text-ice transition-colors">PROGRAMS</a>
+                    <a href="/#plans" class="hover:text-ice transition-colors">PLANS</a>
+                    <a href="/#schedule" class="hover:text-ice transition-colors">TIMINGS</a>
+                </div>
+                <a href="#book" class="hidden lg:inline-block bg-moon text-night border-2 border-moon font-oswald font-bold px-6 py-2 tracking-widest hover:bg-ice hover:border-ice fight-btn">
+                    FREE TRIAL
+                </a>
+                <a href="/" class="md:hidden text-mist font-oswald tracking-widest hover:text-ice"><i class="fa-solid fa-arrow-left mr-1"></i> BACK</a>
+            </div>
         </div>
     </nav>
 
-    <!-- Content -->
-    <section class="py-20 px-4 max-w-6xl mx-auto">
-        <div class="text-center mb-16">
-            <h1 class="text-4xl sm:text-6xl font-black uppercase text-white mb-4">Mixed Martial Arts <span class="text-red-600">(MMA)</span></h1>
-            <p class="text-gray-400 text-lg">Striking, wrestling and submission grappling combined in one complete system.</p>
-        </div>
-        <div class="grid md:grid-cols-2 gap-12 items-center">
-            <div class="space-y-6">
-                <h2 class="text-2xl font-bold text-amber-500 uppercase">About The Program</h2>
-                <p class="text-gray-300 leading-relaxed">Our MMA program is designed for beginners and advanced fighters alike. You will learn how to blend boxing, Muay Thai, wrestling, and Brazilian Jiu-Jitsu into a seamless fighting style.</p>
-                <ul class="space-y-3 mt-6">
-                    <li class="flex items-center"><i class="fa-solid fa-circle-check text-green-500 mr-3"></i> Striking & Footwork</li>
-                    <li class="flex items-center"><i class="fa-solid fa-circle-check text-green-500 mr-3"></i> Takedowns & Defense</li>
-                    <li class="flex items-center"><i class="fa-solid fa-circle-check text-green-500 mr-3"></i> Ground Control & Submissions</li>
-                </ul>
+    <!-- Hero -->
+    <section class="pt-28 pb-16 bg-midnight night-sky border-b border-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-2 mb-6">
+                <a href="/" class="font-mono text-xs text-mist hover:text-ice transition-colors">Home</a>
+                <span class="text-mist/40">/</span>
+                <a href="/#programs" class="font-mono text-xs text-mist hover:text-ice transition-colors">Programs</a>
+                <span class="text-mist/40">/</span>
+                <span class="font-mono text-xs text-ice">MMA</span>
             </div>
-            <div class="bg-[#131c2e] rounded-2xl border border-gray-800 h-80 flex flex-col items-center justify-center text-gray-500">
-                <i class="fa-regular fa-image text-5xl mb-2"></i>
-                <p>Add your MMA photo here later (edit src="")</p>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tighter mb-6 text-moon">
+                MMA TRAINING IN<br><span class="text-ice">BANJARA HILLS, HYDERABAD</span>
+            </h1>
+            <p class="font-mono text-base sm:text-lg text-mist max-w-3xl mb-8">
+                Learn to strike, wrestle, and submit. Our Mixed Martial Arts program blends Boxing, Muay Thai, Wrestling, and BJJ into one complete fighting system. No experience needed.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="#book" class="bg-moon text-night border-2 border-moon font-oswald font-bold text-lg px-8 py-4 tracking-widest text-center hover:bg-ice hover:border-ice fight-btn">
+                    <i class="fa-brands fa-whatsapp mr-2"></i> BOOK FREE TRIAL
+                </a>
+                <a href="#pricing" class="bg-night/40 text-moon border-2 border-moon/60 font-oswald font-bold text-lg px-8 py-4 tracking-widest text-center hover:bg-moon hover:text-night fight-btn">
+                    VIEW PRICING
+                </a>
             </div>
-        </div>
-        <div class="mt-20 text-center">
-            <a href="https://wa.me/917093772127?text=Hello!%20I%20am%20interested%20in%20MMA." class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg"><i class="fa-brands fa-whatsapp mr-2"></i> Book Free Trial on WhatsApp</a>
         </div>
     </section>
+
+    <!-- What You'll Learn -->
+    <section class="py-16 bg-night night-sky border-b border-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-tighter mb-10 border-l-4 border-ice pl-4 text-moon">
+                WHAT YOU WILL <span class="text-ice">LEARN</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="border border-line p-6 bg-dusk hover:border-ice transition-colors">
+                    <i class="fa-solid fa-hand-fist text-3xl text-ice mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3 text-moon">STRIKING</h3>
+                    <p class="font-mono text-sm text-mist leading-relaxed">Punches, kicks, knees, and elbows drawn from Boxing and Muay Thai. Learn combinations, timing, distance management, and how to generate power from every angle.</p>
+                </div>
+                <div class="border border-line p-6 bg-dusk hover:border-ice transition-colors">
+                    <i class="fa-solid fa-people-arrows text-3xl text-ice mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3 text-moon">WRESTLING & TAKEDOWNS</h3>
+                    <p class="font-mono text-sm text-mist leading-relaxed">Single-leg and double-leg takedowns, clinch fighting, cage work, and takedown defense. Control where the fight happens — standing or on the ground.</p>
+                </div>
+                <div class="border border-line p-6 bg-dusk hover:border-ice transition-colors">
+                    <i class="fa-solid fa-arrows-spin text-3xl text-ice mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3 text-moon">GROUND GAME & SUBMISSIONS</h3>
+                    <p class="font-mono text-sm text-mist leading-relaxed">Positional control, guard passing, sweeps, chokes, and joint locks. Drawn from BJJ and wrestling, this is where fights are finished.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Is This For -->
+    <section class="py-16 bg-midnight night-sky border-b border-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-tighter mb-10 border-l-4 border-ice pl-4 text-moon">
+                WHO IS THIS <span class="text-ice">FOR</span>
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="border border-line p-5 bg-dusk">
+                    <p class="font-mono text-sm text-mist"><i class="fa-solid fa-check text-ice mr-2"></i> <strong class="text-moon">Complete beginners</strong> — most of our students started with zero fighting experience.</p>
+                </div>
+                <div class="border border-line p-5 bg-dusk">
+                    <p class="font-mono text-sm text-mist"><i class="fa-solid fa-check text-ice mr-2"></i> <strong class="text-moon">Fitness seekers</strong> — MMA training burns 700–1,000 calories per session. Better than a treadmill.</p>
+                </div>
+                <div class="border border-line p-5 bg-dusk">
+                    <p class="font-mono text-sm text-mist"><i class="fa-solid fa-check text-ice mr-2"></i> <strong class="text-moon">Experienced martial artists</strong> — cross-train and fill gaps in your game.</p>
+                </div>
+                <div class="border border-line p-5 bg-dusk">
+                    <p class="font-mono text-sm text-mist"><i class="fa-solid fa-check text-ice mr-2"></i> <strong class="text-moon">Anyone wanting self-defense</strong> — MMA is the most tested fighting system in real situations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coach -->
+    <section class="py-16 bg-night night-sky border-b border-line">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border border-line bg-dusk night-glow flex flex-col md:flex-row overflow-hidden">
+                <div class="w-full md:w-1/3 h-64 md:h-auto bg-night border-b md:border-b-0 md:border-r border-line overflow-hidden">
+                    <img src="coach-amir.png" alt="Coach Mohd Amir - MMA Head Coach at Wolf MMA Hyderabad" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'">
+                </div>
+                <div class="p-6 sm:p-8 flex-1">
+                    <p class="font-mono text-xs text-ice tracking-widest mb-2">YOUR MMA COACH</p>
+                    <h3 class="text-3xl font-bold text-moon mb-1">MOHD AMIR</h3>
+                    <p class="font-mono text-sm text-ice font-bold tracking-widest mb-4">HEAD COACH & FOUNDER</p>
+                    <p class="font-mono text-sm text-mist leading-relaxed mb-6">15+ years of coaching experience in MMA, Kickboxing, and combat fitness. Certified at the highest level. Affiliated with Iskimos Kickboxing Academy, Intl Shaolins Ninja Kungfu, and Shotokan Karate. Amir personally leads every MMA session and adapts training to each student's level.</p>
+                    <a href="https://wa.me/917093772127?text=Hi%20Coach%20Amir,%20I%20want%20to%20know%20more%20about%20MMA%20training." target="_blank"
+                       class="inline-block bg-moon text-night font-oswald font-bold px-6 py-3 tracking-wider hover:bg-ice transition-colors">
+                        <i class="fa-brands fa-whatsapp mr-2"></i> MESSAGE COACH
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule & Pricing -->
+    <section id="pricing" class="py-16 bg-midnight night-sky border-b border-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-tighter mb-10 border-l-4 border-ice pl-4 text-moon">
+                MMA SCHEDULE & <span class="text-ice">PRICING</span>
+            </h2>
+
+            <!-- Schedule -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                <div class="border border-line p-6 bg-dusk text-center">
+                    <i class="fa-solid fa-sun text-3xl text-ice mb-3"></i>
+                    <p class="font-mono text-xs text-mist tracking-widest mb-1">MON · WED · FRI</p>
+                    <h3 class="font-bold text-xl text-moon mb-2">MORNING BATCH</h3>
+                    <p class="text-2xl font-oswald font-bold text-ice">7:00 AM – 8:00 AM</p>
+                </div>
+                <div class="border border-line p-6 bg-dusk text-center">
+                    <i class="fa-solid fa-moon text-3xl text-ice mb-3"></i>
+                    <p class="font-mono text-xs text-mist tracking-widest mb-1">MON · WED · FRI</p>
+                    <h3 class="font-bold text-xl text-moon mb-2">EVENING BATCH</h3>
+                    <p class="text-2xl font-oswald font-bold text-ice">8:00 PM – 9:00 PM</p>
+                </div>
+            </div>
+
+            <!-- Pricing -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="border border-line p-6 bg-dusk hover:border-ice transition-colors">
+                    <p class="font-mono text-mist/60 text-xs mb-2">01.</p>
+                    <h4 class="text-xl font-bold text-moon mb-3">1 MONTH</h4>
+                    <p class="text-3xl font-oswald font-bold text-moon mb-4">₹4,999</p>
+                    <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20MMA%20Training%20(1%20Month)." target="_blank"
+                       class="block text-center border border-moon/60 text-moon font-oswald font-bold py-2 hover:bg-moon hover:text-night transition-colors">ENQUIRE</a>
+                </div>
+                <div class="border border-line p-6 bg-dusk hover:border-ice transition-colors">
+                    <p class="font-mono text-mist/60 text-xs mb-2">02.</p>
+                    <h4 class="text-xl font-bold text-moon mb-3">3 MONTHS</h4>
+                    <p class="text-3xl font-oswald font-bold text-moon mb-1">₹12,999</p>
+                    <p class="font-mono text-xs text-ice mb-4">Save ₹2,000</p>
+                    <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20MMA%20Training%20(3%20Months)." target="_blank"
+                       class="block text-center border border-moon/60 text-moon font-oswald font-bold py-2 hover:bg-moon hover:text-night transition-colors">ENQUIRE</a>
+                </div>
+                <div class="border border-ice p-6 bg-dusk relative">
+                    <div class="absolute top-0 right-0 bg-ice text-night font-mono text-xs font-bold px-2 py-1">★ BEST VALUE</div>
+                    <p class="font-mono text-mist/60 text-xs mb-2">03.</p>
+                    <h4 class="text-xl font-bold text-ice mb-3">6 MONTHS</h4>
+                    <p class="text-3xl font-oswald font-bold text-moon mb-1">₹19,999</p>
+                    <p class="font-mono text-xs text-ice mb-4">Save ₹10,000</p>
+                    <a href="https://wa.me/917093772127?text=Hi,%20I%20want%20to%20join%20MMA%20Training%20(6%20Months)." target="_blank"
+                       class="block text-center bg-moon text-night font-oswald font-bold py-2 hover:bg-ice transition-colors">ENQUIRE</a>
+                </div>
+                <div class="elite-border p-6 relative">
+                    <p class="font-mono text-mist/60 text-xs mb-2">04.</p>
+                    <h4 class="text-xl font-bold text-ice mb-3">ELITE ANNUAL</h4>
+                    <p class="text-3xl font-oswald font-bold text-moon mb-1">₹34,999</p>
+                    <p class="font-mono text-xs text-mist mb-4">All combat programs included</p>
+                    <a href="https://wa.me/917093772127?text=Hi,%20I%20am%20interested%20in%20the%20Elite%20Annual%20Combat%20Package." target="_blank"
+                       class="block text-center bg-gradient-to-r from-moon to-ice text-night font-oswald font-bold py-2 hover:brightness-110 transition">GET ELITE</a>
+                </div>
+            </div>
+
+            <div class="mt-6 border border-line p-4 bg-dusk">
+                <p class="font-mono text-xs text-mist"><i class="fa-solid fa-circle-info text-ice mr-2"></i> One-time admission fee of ₹500 applies for new enrollments. All fees are non-refundable and non-transferable.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-night night-sky border-b border-line">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-tighter mb-10 border-l-4 border-ice pl-4 text-moon">
+                MMA TRAINING <span class="text-ice">FAQ</span>
+            </h2>
+            <div class="space-y-4 font-mono text-sm">
+                <details class="border border-line p-5 bg-dusk" open>
+                    <summary class="text-moon font-bold cursor-pointer text-base">What will I learn in MMA training at Wolf MMA?</summary>
+                    <p class="text-mist mt-3 leading-relaxed">You will learn striking (boxing, kicks, knees, elbows), wrestling takedowns and defense, and ground grappling including submissions and positional control. The program blends techniques from Muay Thai, Wrestling, and Brazilian Jiu-Jitsu into a complete fighting system.</p>
+                </details>
+                <details class="border border-line p-5 bg-dusk">
+                    <summary class="text-moon font-bold cursor-pointer text-base">Do I need any experience to join MMA classes?</summary>
+                    <p class="text-mist mt-3 leading-relaxed">No. Most students at Wolf MMA start with zero martial arts experience. Coach Amir adapts every drill and sparring session to your current level. You will be paired with training partners of similar size and experience.</p>
+                </details>
+                <details class="border border-line p-5 bg-dusk">
+                    <summary class="text-moon font-bold cursor-pointer text-base">How much does MMA training cost in Hyderabad?</summary>
+                    <p class="text-mist mt-3 leading-relaxed">MMA training at Wolf MMA costs ₹4,999 per month, ₹12,999 for 3 months, or ₹19,999 for 6 months. The Elite Annual Package covering all combat programs (MMA, Boxing, Kickboxing, BJJ) is ₹34,999 per year.</p>
+                </details>
+                <details class="border border-line p-5 bg-dusk">
+                    <summary class="text-moon font-bold cursor-pointer text-base">What is the MMA class schedule?</summary>
+                    <p class="text-mist mt-3 leading-relaxed">MMA classes run on Monday, Wednesday, and Friday. Morning batch: 7:00–8:00 AM. Evening batch: 8:00–9:00 PM. The gym is open Mon–Sat from 5 AM to 11 AM and 5 PM to 11 PM.</p>
+                </details>
+                <details class="border border-line p-5 bg-dusk">
+                    <summary class="text-moon font-bold cursor-pointer text-base">What should I bring to my first MMA class?</summary>
+                    <p class="text-mist mt-3 leading-relaxed">Comfortable workout clothes (t-shirt and shorts), a water bottle, and a small towel. Gloves and pads are available at the gym. If you plan to train regularly, we recommend getting your own MMA gloves and shin guards — Coach Amir can advise on brands.</p>
+                </details>
+                <details class="border border-line p-5 bg-dusk">
+                    <summary class="text-moon font-bold cursor-pointer text-base">Is MMA training safe for beginners?</summary>
+                    <p class="text-mist mt-3 leading-relaxed">Yes. Sparring is optional and only introduced when you are ready. Beginner classes focus on technique, drills, and pad work. Contact is controlled and supervised at all times.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Free Trial CTA -->
+    <section id="book" class="py-16 bg-midnight night-sky">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-5xl font-bold tracking-tighter mb-4 text-moon">
+                TRY A CLASS <span class="text-ice">FREE</span>
+            </h2>
+            <p class="font-mono text-mist mb-8 max-w-xl mx-auto">Walk in for a free MMA trial class. No commitment, no payment. Just show up, train, and see if it is for you.</p>
+
+            <div class="border border-line bg-dusk p-6 sm:p-8 max-w-md mx-auto">
+                <form id="trial-form" class="space-y-4 font-mono text-sm text-left">
+                    <div>
+                        <label for="name" class="block text-moon font-bold mb-2">YOUR NAME</label>
+                        <input type="text" id="name" class="w-full bg-night border border-line p-3 text-moon placeholder-mist/50 focus:outline-none focus:border-ice" placeholder="Enter name" required>
+                    </div>
+                    <div>
+                        <label class="block text-moon font-bold mb-2">PREFERRED SLOT</label>
+                        <select id="timeslot" class="w-full bg-night border border-line p-3 text-moon focus:outline-none focus:border-ice">
+                            <option value="Morning (7:00 AM - 8:00 AM)">Morning (7:00 AM – 8:00 AM)</option>
+                            <option value="Evening (8:00 PM - 9:00 PM)">Evening (8:00 PM – 9:00 PM)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-moon text-night border-2 border-moon font-oswald font-bold text-xl py-4 tracking-widest hover:bg-ice hover:border-ice fight-btn">
+                        <i class="fa-brands fa-whatsapp mr-2"></i> BOOK NOW
+                    </button>
+                </form>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row justify-center gap-6 font-mono text-sm text-mist">
+                <div><i class="fa-solid fa-location-dot text-ice mr-2"></i> Banjara Hills, Hyderabad</div>
+                <div><i class="fa-solid fa-phone text-ice mr-2"></i> <a href="tel:+917093772127" class="hover:text-ice">+91 70937 72127</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Programs -->
+    <section class="py-12 bg-night border-t border-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-xl font-bold tracking-widest text-mist mb-6">EXPLORE OTHER PROGRAMS</h3>
+            <div class="flex flex-wrap gap-3">
+                <a href="program-boxing.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">BOXING</a>
+                <a href="program-kickboxing.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">KICKBOXING</a>
+                <a href="program-bjj.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">BJJ & WRESTLING</a>
+                <a href="program-karate.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">KARATE</a>
+                <a href="program-strength.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">STRENGTH</a>
+                <a href="program-calisthenics.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">CALISTHENICS</a>
+                <a href="program-parkour.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">PARKOUR</a>
+                <a href="program-kids.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">KIDS</a>
+                <a href="program-personal-training.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">PERSONAL TRAINING</a>
+                <a href="program-online.html" class="border border-line px-4 py-2 font-oswald font-bold text-sm text-moon hover:bg-ice hover:text-night hover:border-ice transition-colors">ONLINE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-night border-t border-line py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <a href="/" class="text-3xl font-oswald font-bold tracking-widest text-moon">WOLF <span class="text-ice">MMA</span></a>
+            <p class="font-mono text-xs text-mist/70 mt-4 mb-4">&copy; 2016 Wolf MMA Fitness Academy, Hyderabad.</p>
+            <div class="flex justify-center space-x-4">
+                <a href="https://wa.me/917093772127" class="text-mist hover:text-ice" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-xl"></i></a>
+                <a href="https://www.instagram.com/wolf_mma_fitness/" class="text-mist hover:text-ice" aria-label="Instagram"><i class="fa-brands fa-instagram text-xl"></i></a>
+                <a href="https://www.youtube.com/@Ak.mma.fitness" class="text-mist hover:text-ice" aria-label="YouTube"><i class="fa-brands fa-youtube text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Form → WhatsApp -->
+    <script>
+        document.getElementById('trial-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            if (!name) return;
+            const slot = document.getElementById('timeslot').value;
+            const msg = `Hello Wolf MMA! My name is ${name}. I would like to book a free trial for MMA Training. Preferred slot: ${slot}.`;
+            window.open(`https://wa.me/917093772127?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+            this.reset();
+        });
+    </script>
+
 </body>
 </html>
